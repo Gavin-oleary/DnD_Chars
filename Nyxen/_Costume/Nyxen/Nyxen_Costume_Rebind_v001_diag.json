@@ -1,0 +1,77 @@
+{
+  "character": "nyxen",
+  "garment_verts": 999974,
+  "fk_error": 1.9799916202600798e-05,
+  "align": {
+    "rot_deg": [
+      -0.52,
+      0.08,
+      0.04
+    ],
+    "trans_cm": [
+      -0.06,
+      0.69,
+      -0.63
+    ],
+    "scale": 0.9903
+  },
+  "pose": {
+    "arm_l": {
+      "deg": {
+        "clavicle_l": 17.3,
+        "upperarm_l": 24.1,
+        "lowerarm_l": 37.8,
+        "hand_l": 19.1
+      },
+      "cover_dist_cm_median_before": 9.71,
+      "cover_dist_cm_median_after": 0.74,
+      "cover_dist_cm_p90_before": 23.9,
+      "cover_dist_cm_p90_after": 1.64
+    },
+    "arm_r": {
+      "deg": {
+        "clavicle_r": 17.6,
+        "upperarm_r": 31.3,
+        "lowerarm_r": 34.7,
+        "hand_r": 35.4
+      },
+      "cover_dist_cm_median_before": 9.86,
+      "cover_dist_cm_median_after": 0.73,
+      "cover_dist_cm_p90_before": 23.97,
+      "cover_dist_cm_p90_after": 1.71
+    }
+  },
+  "sleeve_seed_arm": 123227,
+  "sleeve_frac": 0.181,
+  "arm_weight_allowed_frac": 0.181,
+  "unpose_roundtrip_err_cm": 8.526512829121202e-14,
+  "rest_interior_verts": 2386,
+  "rest_penetrating_after": 4261,
+  "rest_penetrating_frac_near": 0.0052,
+  "max_push_cm": 8.9,
+  "p95_push_cm": 7.0,
+  "parts": [
+    "NY_Waist_Tabard_HipScales_Composite",
+    "NY_Left_Hip_Mask_Source",
+    "NY_Left_Side_Accessory_Source",
+    "NY_Right_Side_Accessory_Source",
+    "NY_Mantle_Cuirass_Collar_Composite",
+    "NY_Left_Trouser_Greave_Source",
+    "NY_Right_Trouser_Greave_Source",
+    "NY_Right_Boot_Source",
+    "NY_Left_Boot_Source",
+    "NY_Right_Knee_Strap_Source",
+    "NY_Left_Knee_Strap_Source",
+    "NY_Right_Vambrace_Source",
+    "NY_Left_Vambrace_Source"
+  ],
+  "clearance": {
+    "near_frac": 0.822,
+    "interior_verts": 40672,
+    "shallow_pen_verts_before": 277183,
+    "shallow_pen_verts_after": 2757,
+    "max_push_cm": 3.4,
+    "p95_push_cm": 3.4,
+    "moved_frac": 0.7672
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "character": "agmundr",
+  "garment_verts": 999940,
+  "fk_error": 4.9396624177688864e-05,
+  "align": {
+    "rot_deg": [
+      -2.34,
+      -0.19,
+      -0.16
+    ],
+    "trans_cm": [
+      -0.1,
+      -3.15,
+      0.24
+    ],
+    "scale": 1.015
+  },
+  "pose": {},
+  "arm_weight_allowed_frac": 0.1263,
+  "unpose_roundtrip_err_cm": 8.526512829121202e-14,
+  "rest_interior_verts": 3449,
+  "rest_penetrating_after": 9702,
+  "rest_penetrating_frac_near": 0.0238,
+  "max_push_cm": 16.51,
+  "p95_push_cm": 12.71,
+  "parts": [
+    "AG_Cuirass_Pauldrons_Composite",
+    "AG_Gorget_Collar",
+    "AG_Fur_Mantle_Axe_Composite",
+    "AG_Kilt_Belt_Sash_Composite",
+    "AG_Waist_Inner_Layer",
+    "AG_Right_Greave_Boot",
+    "AG_Left_Greave_Boot",
+    "AG_Left_Bracer",
+    "AG_Right_Bracer",
+    "AG_Front_Pouch",
+    "AG_Rear_Pouch"
+  ],
+  "clearance": {
+    "near_frac": 0.6981,
+    "interior_verts": 163427,
+    "shallow_pen_verts_before": 137419,
+    "shallow_pen_verts_after": 4357,
+    "max_push_cm": 3.4,
+    "p95_push_cm": 3.4,
+    "moved_frac": 0.5059
+  }
+}

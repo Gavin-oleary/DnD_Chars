@@ -1,0 +1,21 @@
+{
+  "source": "Z:\\characters\\production\\character_pipeline\\wardrobe_core4\\agmundr_rodin_review\\agmundr_costume_rig_candidate_v005.blend",
+  "armature": "root",
+  "costume_meshes": [
+    "AG_Cuirass_Pauldrons_Composite",
+    "AG_Gorget_Collar",
+    "AG_Fur_Mantle_Axe_Composite",
+    "AG_Kilt_Belt_Sash_Composite",
+    "AG_Waist_Inner_Layer",
+    "AG_Right_Greave_Boot",
+    "AG_Left_Greave_Boot",
+    "AG_Left_Bracer",
+    "AG_Right_Bracer",
+    "AG_Front_Pouch",
+    "AG_Rear_Pouch"
+  ],
+  "costume_vertices": 999940,
+  "fbx": "Agmundr_Costume_Rig_Candidate.fbx",
+  "pose_frame": 1,
+  "diagnostic_body_in_fbx": false
+}

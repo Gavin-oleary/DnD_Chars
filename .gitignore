@@ -14,3 +14,6 @@
 
 # Local-only Blender side project, never committed
 /_BLENDER_SIDE_PROJECT/
+
+# Windows folder metadata
+desktop.ini

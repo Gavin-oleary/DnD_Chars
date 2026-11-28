@@ -1,0 +1,47 @@
+{
+  "character": "rose",
+  "garment_verts": 886935,
+  "fk_error": 1.6052530796173414e-05,
+  "align": {
+    "rot_deg": [
+      -0.12,
+      0.02,
+      -0.04
+    ],
+    "trans_cm": [
+      -0.04,
+      4.78,
+      1.27
+    ],
+    "scale": 1.01
+  },
+  "pose": {},
+  "arm_weight_allowed_frac": 0.1247,
+  "unpose_roundtrip_err_cm": 8.526512829121202e-14,
+  "rest_interior_verts": 376,
+  "rest_penetrating_after": 1799,
+  "rest_penetrating_frac_near": 0.0034,
+  "max_push_cm": 16.33,
+  "p95_push_cm": 10.23,
+  "parts": [
+    "RO_Right_Hip_Medical_Satchel_Source",
+    "RO_Surcoat_Tassets_Composite",
+    "RO_Left_Shoulder_Cape_Source",
+    "RO_Cuirass_Collar_Belt_Vials_Composite",
+    "RO_Right_Greave_Boot_Source",
+    "RO_Left_Greave_Boot_Source",
+    "RO_Right_Pauldron_UpperArm_Source",
+    "RO_Left_Pauldron_UpperArm_Source",
+    "RO_Left_Vambrace_Gauntlet_Source",
+    "RO_Right_Vambrace_Gauntlet_Source"
+  ],
+  "clearance": {
+    "near_frac": 0.7954,
+    "interior_verts": 60041,
+    "shallow_pen_verts_before": 181665,
+    "shallow_pen_verts_after": 1869,
+    "max_push_cm": 3.4,
+    "p95_push_cm": 3.4,
+    "moved_frac": 0.6764
+  }
+}

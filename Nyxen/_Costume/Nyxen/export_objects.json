@@ -1,0 +1,23 @@
+{
+  "source": "Z:\\characters\\production\\character_pipeline\\wardrobe_core4\\nyxen_rodin_review\\nyxen_costume_rig_candidate_v009.blend",
+  "armature": "root",
+  "costume_meshes": [
+    "NY_Waist_Tabard_HipScales_Composite",
+    "NY_Left_Hip_Mask_Source",
+    "NY_Left_Side_Accessory_Source",
+    "NY_Right_Side_Accessory_Source",
+    "NY_Mantle_Cuirass_Collar_Composite",
+    "NY_Left_Trouser_Greave_Source",
+    "NY_Right_Trouser_Greave_Source",
+    "NY_Right_Boot_Source",
+    "NY_Left_Boot_Source",
+    "NY_Right_Knee_Strap_Source",
+    "NY_Left_Knee_Strap_Source",
+    "NY_Right_Vambrace_Source",
+    "NY_Left_Vambrace_Source"
+  ],
+  "costume_vertices": 999974,
+  "fbx": "Nyxen_Costume_Rig_Candidate.fbx",
+  "pose_frame": 1,
+  "diagnostic_body_in_fbx": false
+}

@@ -1,0 +1,1007 @@
+{
+  "actions": [],
+  "blender": {
+    "background": true,
+    "build_hash": "02f0899d78e3",
+    "version": "5.3.0",
+    "version_tuple": [
+      5,
+      3,
+      0
+    ]
+  },
+  "hard_gate_pass": true,
+  "input": "Z:\\characters\\production\\character_pipeline\\wardrobe_core4\\final_candidates\\Agmundr\\Agmundr_Costume_Rig_Candidate.fbx",
+  "issues": [
+    {
+      "code": "degenerate_faces",
+      "count": 6,
+      "severity": "warning"
+    },
+    {
+      "code": "zero_length_edges",
+      "count": 3,
+      "severity": "warning"
+    }
+  ],
+  "material_details": [
+    {
+      "image_texture_nodes": 4,
+      "images": [
+        "texture_diffuse_00.png",
+        "texture_metallic_00.png",
+        "texture_normal_00.png",
+        "texture_roughness_00.png"
+      ],
+      "name": "AG_armor_Rodin_PBR",
+      "node_count": 7,
+      "use_nodes": true
+    }
+  ],
+  "materials": [
+    "AG_armor_Rodin_PBR"
+  ],
+  "meshes": [
+    {
+      "boundary_edges": 0,
+      "connected_components": 1,
+      "data_name": "AG_Cuirass_Pauldrons_Composite_mesh.002",
+      "degenerate_faces": 2,
+      "edges": 581694,
+      "flat_polygons": 0,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "AG_armor_Rodin_PBR"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [
+        {
+          "name": "root",
+          "type": "ARMATURE"
+        }
+      ],
+      "name": "AG_Cuirass_Pauldrons_Composite",
+      "non_manifold_edges": 0,
+      "polygons": 387796,
+      "refinement_modifiers": [],
+      "shape_keys": 0,
+      "smooth_polygon_ratio": 1.0,
+      "smooth_polygons": 387796,
+      "source_polygons": 387796,
+      "source_vertices": 193898,
+      "triangles": 387796,
+      "uv_layers": 1,
+      "vertex_groups": 59,
+      "vertices": 193898,
+      "weighted_vertices": 193898,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          -0.564205,
+          -0.273233,
+          1.408637
+        ],
+        [
+          0.564932,
+          0.273395,
+          1.981921
+        ]
+      ],
+      "zero_length_edges": 1
+    },
+    {
+      "boundary_edges": 0,
+      "connected_components": 1,
+      "data_name": "AG_Front_Pouch_mesh.001",
+      "degenerate_faces": 0,
+      "edges": 74598,
+      "flat_polygons": 0,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "AG_armor_Rodin_PBR"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [
+        {
+          "name": "root",
+          "type": "ARMATURE"
+        }
+      ],
+      "name": "AG_Front_Pouch",
+      "non_manifold_edges": 0,
+      "polygons": 49732,
+      "refinement_modifiers": [],
+      "shape_keys": 0,
+      "smooth_polygon_ratio": 1.0,
+      "smooth_polygons": 49732,
+      "source_polygons": 49732,
+      "source_vertices": 24854,
+      "triangles": 49732,
+      "uv_layers": 1,
+      "vertex_groups": 14,
+      "vertices": 24854,
+      "weighted_vertices": 24854,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          -0.337325,
+          -0.34751,
+          0.877775
+        ],
+        [
+          -0.059553,
+          -0.17898,
+          1.229212
+        ]
+      ],
+      "zero_length_edges": 0
+    },
+    {
+      "boundary_edges": 0,
+      "connected_components": 1,
+      "data_name": "AG_Fur_Mantle_Axe_Composite_mesh.001",
+      "degenerate_faces": 4,
+      "edges": 475197,
+      "flat_polygons": 0,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "AG_armor_Rodin_PBR"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [
+        {
+          "name": "root",
+          "type": "ARMATURE"
+        }
+      ],
+      "name": "AG_Fur_Mantle_Axe_Composite",
+      "non_manifold_edges": 0,
+      "polygons": 316798,
+      "refinement_modifiers": [],
+      "shape_keys": 0,
+      "smooth_polygon_ratio": 1.0,
+      "smooth_polygons": 316798,
+      "source_polygons": 316798,
+      "source_vertices": 158393,
+      "triangles": 316798,
+      "uv_layers": 1,
+      "vertex_groups": 55,
+      "vertices": 158393,
+      "weighted_vertices": 158393,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          -0.447606,
+          0.135068,
+          1.242427
+        ],
+        [
+          0.477434,
+          0.348266,
+          2.015241
+        ]
+      ],
+      "zero_length_edges": 2
+    },
+    {
+      "boundary_edges": 0,
+      "connected_components": 1,
+      "data_name": "AG_Gorget_Collar_mesh.001",
+      "degenerate_faces": 0,
+      "edges": 43821,
+      "flat_polygons": 0,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "AG_armor_Rodin_PBR"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [
+        {
+          "name": "root",
+          "type": "ARMATURE"
+        }
+      ],
+      "name": "AG_Gorget_Collar",
+      "non_manifold_edges": 0,
+      "polygons": 29214,
+      "refinement_modifiers": [],
+      "shape_keys": 0,
+      "smooth_polygon_ratio": 1.0,
+      "smooth_polygons": 29214,
+      "source_polygons": 29214,
+      "source_vertices": 14609,
+      "triangles": 29214,
+      "uv_layers": 1,
+      "vertex_groups": 13,
+      "vertices": 14609,
+      "weighted_vertices": 14609,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          -0.100818,
+          -0.130705,
+          1.87889
+        ],
+        [
+          0.097731,
+          0.080474,
+          2.035434
+        ]
+      ],
+      "zero_length_edges": 0
+    },
+    {
+      "boundary_edges": 0,
+      "connected_components": 1,
+      "data_name": "AG_Kilt_Belt_Sash_Composite_mesh.001",
+      "degenerate_faces": 0,
+      "edges": 959649,
+      "flat_polygons": 0,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "AG_armor_Rodin_PBR"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [
+        {
+          "name": "root",
+          "type": "ARMATURE"
+        }
+      ],
+      "name": "AG_Kilt_Belt_Sash_Composite",
+      "non_manifold_edges": 0,
+      "polygons": 639766,
+      "refinement_modifiers": [],
+      "shape_keys": 0,
+      "smooth_polygon_ratio": 1.0,
+      "smooth_polygons": 639766,
+      "source_polygons": 639766,
+      "source_vertices": 319831,
+      "triangles": 639766,
+      "uv_layers": 1,
+      "vertex_groups": 31,
+      "vertices": 319831,
+      "weighted_vertices": 319831,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          -0.457169,
+          -0.30851,
+          0.319176
+        ],
+        [
+          0.401462,
+          0.303147,
+          1.460519
+        ]
+      ],
+      "zero_length_edges": 0
+    },
+    {
+      "boundary_edges": 0,
+      "connected_components": 1,
+      "data_name": "AG_Left_Bracer_mesh.002",
+      "degenerate_faces": 0,
+      "edges": 88683,
+      "flat_polygons": 0,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "AG_armor_Rodin_PBR"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [
+        {
+          "name": "root",
+          "type": "ARMATURE"
+        }
+      ],
+      "name": "AG_Left_Bracer",
+      "non_manifold_edges": 0,
+      "polygons": 59122,
+      "refinement_modifiers": [],
+      "shape_keys": 0,
+      "smooth_polygon_ratio": 1.0,
+      "smooth_polygons": 59122,
+      "source_polygons": 59122,
+      "source_vertices": 29561,
+      "triangles": 59122,
+      "uv_layers": 1,
+      "vertex_groups": 13,
+      "vertices": 29561,
+      "weighted_vertices": 29561,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          -0.754761,
+          -0.082772,
+          1.202699
+        ],
+        [
+          -0.456697,
+          0.103815,
+          1.535461
+        ]
+      ],
+      "zero_length_edges": 0
+    },
+    {
+      "boundary_edges": 0,
+      "connected_components": 1,
+      "data_name": "AG_Left_Greave_Boot_mesh.001",
+      "degenerate_faces": 0,
+      "edges": 256032,
+      "flat_polygons": 0,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "AG_armor_Rodin_PBR"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [
+        {
+          "name": "root",
+          "type": "ARMATURE"
+        }
+      ],
+      "name": "AG_Left_Greave_Boot",
+      "non_manifold_edges": 0,
+      "polygons": 170688,
+      "refinement_modifiers": [],
+      "shape_keys": 0,
+      "smooth_polygon_ratio": 1.0,
+      "smooth_polygons": 170688,
+      "source_polygons": 170688,
+      "source_vertices": 85346,
+      "triangles": 170688,
+      "uv_layers": 1,
+      "vertex_groups": 18,
+      "vertices": 85346,
+      "weighted_vertices": 85346,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          -0.378483,
+          -0.258503,
+          0.0
+        ],
+        [
+          -0.085119,
+          0.185969,
+          0.780975
+        ]
+      ],
+      "zero_length_edges": 0
+    },
+    {
+      "boundary_edges": 0,
+      "connected_components": 1,
+      "data_name": "AG_Rear_Pouch_mesh.001",
+      "degenerate_faces": 0,
+      "edges": 35262,
+      "flat_polygons": 0,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "AG_armor_Rodin_PBR"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [
+        {
+          "name": "root",
+          "type": "ARMATURE"
+        }
+      ],
+      "name": "AG_Rear_Pouch",
+      "non_manifold_edges": 0,
+      "polygons": 23508,
+      "refinement_modifiers": [],
+      "shape_keys": 0,
+      "smooth_polygon_ratio": 1.0,
+      "smooth_polygons": 23508,
+      "source_polygons": 23508,
+      "source_vertices": 11756,
+      "triangles": 23508,
+      "uv_layers": 1,
+      "vertex_groups": 13,
+      "vertices": 11756,
+      "weighted_vertices": 11756,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          0.179907,
+          0.215332,
+          0.92345
+        ],
+        [
+          0.31606,
+          0.345398,
+          1.383713
+        ]
+      ],
+      "zero_length_edges": 0
+    },
+    {
+      "boundary_edges": 0,
+      "connected_components": 1,
+      "data_name": "AG_Right_Bracer_mesh.002",
+      "degenerate_faces": 0,
+      "edges": 88722,
+      "flat_polygons": 0,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "AG_armor_Rodin_PBR"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [
+        {
+          "name": "root",
+          "type": "ARMATURE"
+        }
+      ],
+      "name": "AG_Right_Bracer",
+      "non_manifold_edges": 0,
+      "polygons": 59148,
+      "refinement_modifiers": [],
+      "shape_keys": 0,
+      "smooth_polygon_ratio": 1.0,
+      "smooth_polygons": 59148,
+      "source_polygons": 59148,
+      "source_vertices": 29574,
+      "triangles": 59148,
+      "uv_layers": 1,
+      "vertex_groups": 13,
+      "vertices": 29574,
+      "weighted_vertices": 29574,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          0.456697,
+          -0.082773,
+          1.202699
+        ],
+        [
+          0.75476,
+          0.103816,
+          1.535462
+        ]
+      ],
+      "zero_length_edges": 0
+    },
+    {
+      "boundary_edges": 0,
+      "connected_components": 1,
+      "data_name": "AG_Right_Greave_Boot_mesh.001",
+      "degenerate_faces": 0,
+      "edges": 255771,
+      "flat_polygons": 0,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "AG_armor_Rodin_PBR"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [
+        {
+          "name": "root",
+          "type": "ARMATURE"
+        }
+      ],
+      "name": "AG_Right_Greave_Boot",
+      "non_manifold_edges": 0,
+      "polygons": 170514,
+      "refinement_modifiers": [],
+      "shape_keys": 0,
+      "smooth_polygon_ratio": 1.0,
+      "smooth_polygons": 170514,
+      "source_polygons": 170514,
+      "source_vertices": 85259,
+      "triangles": 170514,
+      "uv_layers": 1,
+      "vertex_groups": 18,
+      "vertices": 85259,
+      "weighted_vertices": 85259,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          0.085119,
+          -0.258503,
+          -0.0
+        ],
+        [
+          0.378483,
+          0.185969,
+          0.780975
+        ]
+      ],
+      "zero_length_edges": 0
+    },
+    {
+      "boundary_edges": 0,
+      "connected_components": 1,
+      "data_name": "AG_Waist_Inner_Layer_mesh.001",
+      "degenerate_faces": 0,
+      "edges": 140571,
+      "flat_polygons": 0,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "AG_armor_Rodin_PBR"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [
+        {
+          "name": "root",
+          "type": "ARMATURE"
+        }
+      ],
+      "name": "AG_Waist_Inner_Layer",
+      "non_manifold_edges": 0,
+      "polygons": 93714,
+      "refinement_modifiers": [],
+      "shape_keys": 0,
+      "smooth_polygon_ratio": 1.0,
+      "smooth_polygons": 93714,
+      "source_polygons": 93714,
+      "source_vertices": 46859,
+      "triangles": 93714,
+      "uv_layers": 1,
+      "vertex_groups": 29,
+      "vertices": 46859,
+      "weighted_vertices": 46859,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          -0.296268,
+          -0.186554,
+          0.705983
+        ],
+        [
+          0.297425,
+          0.099332,
+          1.233538
+        ]
+      ],
+      "zero_length_edges": 0
+    }
+  ],
+  "objects": [
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        1.129137,
+        0.573284,
+        0.546629
+      ],
+      "hidden_render": false,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "AG_Cuirass_Pauldrons_Composite",
+      "parent": "root",
+      "rotation_euler": [
+        1.570797,
+        0.0,
+        -0.0
+      ],
+      "scale": [
+        107.000008,
+        107.000008,
+        107.000008
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.277772,
+        0.351437,
+        0.16853
+      ],
+      "hidden_render": false,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "AG_Front_Pouch",
+      "parent": "root",
+      "rotation_euler": [
+        1.570797,
+        0.0,
+        -0.0
+      ],
+      "scale": [
+        107.000008,
+        107.000008,
+        107.000008
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.92504,
+        0.772814,
+        0.213197
+      ],
+      "hidden_render": false,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "AG_Fur_Mantle_Axe_Composite",
+      "parent": "root",
+      "rotation_euler": [
+        1.570797,
+        0.0,
+        -0.0
+      ],
+      "scale": [
+        107.000008,
+        107.000008,
+        107.000008
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.198548,
+        0.156543,
+        0.211178
+      ],
+      "hidden_render": false,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "AG_Gorget_Collar",
+      "parent": "root",
+      "rotation_euler": [
+        1.570797,
+        0.0,
+        -0.0
+      ],
+      "scale": [
+        107.000008,
+        107.000008,
+        107.000008
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.858631,
+        1.141344,
+        0.611657
+      ],
+      "hidden_render": false,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "AG_Kilt_Belt_Sash_Composite",
+      "parent": "root",
+      "rotation_euler": [
+        1.570797,
+        0.0,
+        -0.0
+      ],
+      "scale": [
+        107.000008,
+        107.000008,
+        107.000008
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.298064,
+        0.332762,
+        0.186587
+      ],
+      "hidden_render": false,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "AG_Left_Bracer",
+      "parent": "root",
+      "rotation_euler": [
+        1.570797,
+        0.0,
+        -0.0
+      ],
+      "scale": [
+        107.000008,
+        107.000008,
+        107.000008
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.293364,
+        0.780975,
+        0.444472
+      ],
+      "hidden_render": false,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "AG_Left_Greave_Boot",
+      "parent": "root",
+      "rotation_euler": [
+        1.570797,
+        0.0,
+        -0.0
+      ],
+      "scale": [
+        107.000008,
+        107.000008,
+        107.000008
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.136153,
+        0.460264,
+        0.130066
+      ],
+      "hidden_render": false,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "AG_Rear_Pouch",
+      "parent": "root",
+      "rotation_euler": [
+        1.570797,
+        0.0,
+        -0.0
+      ],
+      "scale": [
+        107.000008,
+        107.000008,
+        107.000008
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.298063,
+        0.332763,
+        0.186589
+      ],
+      "hidden_render": false,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "AG_Right_Bracer",
+      "parent": "root",
+      "rotation_euler": [
+        1.570797,
+        0.0,
+        -0.0
+      ],
+      "scale": [
+        107.000008,
+        107.000008,
+        107.000008
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.293364,
+        0.780975,
+        0.444472
+      ],
+      "hidden_render": false,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "AG_Right_Greave_Boot",
+      "parent": "root",
+      "rotation_euler": [
+        1.570797,
+        0.0,
+        -0.0
+      ],
+      "scale": [
+        107.000008,
+        107.000008,
+        107.000008
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.593693,
+        0.527555,
+        0.285886
+      ],
+      "hidden_render": false,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "AG_Waist_Inner_Layer",
+      "parent": "root",
+      "rotation_euler": [
+        1.570797,
+        0.0,
+        -0.0
+      ],
+      "scale": [
+        107.000008,
+        107.000008,
+        107.000008
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        1.798592,
+        1.094922,
+        2.223212
+      ],
+      "hidden_render": false,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "root",
+      "parent": null,
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        0.01,
+        0.01,
+        0.01
+      ],
+      "transform_is_finite": true,
+      "type": "ARMATURE"
+    }
+  ],
+  "scene": {
+    "bounds": {
+      "dimensions": [
+        1.509521,
+        0.695776,
+        2.035434
+      ],
+      "max": [
+        0.75476,
+        0.348266,
+        2.035434
+      ],
+      "min": [
+        -0.754761,
+        -0.34751,
+        0.0
+      ]
+    },
+    "fps": 25.0,
+    "frame_end": 250,
+    "frame_start": 1,
+    "name": "Scene"
+  },
+  "schema_version": 3,
+  "totals": {
+    "actions": 0,
+    "armatures": 1,
+    "bones": 341,
+    "boundary_edges": 0,
+    "cameras": 0,
+    "constraints": 0,
+    "degenerate_faces": 6,
+    "edges": 3000000,
+    "flat_polygons": 0,
+    "geometry_nodes_modifiers": 0,
+    "images": 4,
+    "invalid_vertices": 0,
+    "isolated_vertices": 0,
+    "lights": 0,
+    "materials": 1,
+    "mesh_objects": 11,
+    "missing_material_faces": 0,
+    "node_materials": 1,
+    "non_manifold_edges": 0,
+    "objects": 12,
+    "polygons": 2000000,
+    "refinement_modifiers": 0,
+    "rigid_body_objects": 0,
+    "shape_keys": 0,
+    "simulation_modifiers": 0,
+    "smooth_polygons": 2000000,
+    "textured_materials": 1,
+    "triangles": 2000000,
+    "uv_mapped_meshes": 11,
+    "vertices": 999940,
+    "weighted_meshes": 11,
+    "wire_edges": 0,
+    "zero_length_edges": 3
+  }
+}

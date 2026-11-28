@@ -1,0 +1,65 @@
+{
+  "character": "astaroth",
+  "garment_verts": 999975,
+  "fk_error": 1.5439495399505176e-05,
+  "align": {
+    "rot_deg": [
+      -0.43,
+      -0.04,
+      0.07
+    ],
+    "trans_cm": [
+      -0.17,
+      9.34,
+      0.98
+    ],
+    "scale": 1.0185
+  },
+  "pose": {
+    "arm_l": {
+      "deg": {
+        "clavicle_l": 17.3,
+        "upperarm_l": 100.0,
+        "lowerarm_l": 61.8,
+        "hand_l": 43.3
+      },
+      "cover_dist_cm_median_before": 11.63,
+      "cover_dist_cm_median_after": 1.06,
+      "cover_dist_cm_p90_before": 18.78,
+      "cover_dist_cm_p90_after": 4.3
+    },
+    "arm_r": {
+      "deg": {
+        "clavicle_r": 17.0,
+        "upperarm_r": 101.6,
+        "lowerarm_r": 57.7,
+        "hand_r": 33.2
+      },
+      "cover_dist_cm_median_before": 11.27,
+      "cover_dist_cm_median_after": 1.16,
+      "cover_dist_cm_p90_before": 18.43,
+      "cover_dist_cm_p90_after": 4.22
+    }
+  },
+  "sleeve_seed_arm": 92435,
+  "sleeve_frac": 0.127,
+  "arm_weight_allowed_frac": 0.127,
+  "unpose_roundtrip_err_cm": 8.526512829121202e-14,
+  "rest_interior_verts": 4781,
+  "rest_penetrating_after": 6282,
+  "rest_penetrating_frac_near": 0.0091,
+  "max_push_cm": 9.0,
+  "p95_push_cm": 5.6,
+  "parts": [
+    "AS_Rodin_Costume_Composite"
+  ],
+  "clearance": {
+    "near_frac": 0.6917,
+    "interior_verts": 52603,
+    "shallow_pen_verts_before": 234660,
+    "shallow_pen_verts_after": 4229,
+    "max_push_cm": 3.4,
+    "p95_push_cm": 3.4,
+    "moved_frac": 0.6126
+  }
+}

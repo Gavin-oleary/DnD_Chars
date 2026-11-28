@@ -1,0 +1,928 @@
+{
+  "actions": [],
+  "blender": {
+    "background": true,
+    "build_hash": "02f0899d78e3",
+    "version": "5.3.0",
+    "version_tuple": [
+      5,
+      3,
+      0
+    ]
+  },
+  "hard_gate_pass": true,
+  "input": "Z:\\characters\\production\\character_pipeline\\wardrobe_core4\\final_candidates\\Rose\\Rose_Costume_Rig_Candidate.fbx",
+  "issues": [
+    {
+      "code": "degenerate_faces",
+      "count": 26,
+      "severity": "warning"
+    },
+    {
+      "code": "zero_length_edges",
+      "count": 14,
+      "severity": "warning"
+    }
+  ],
+  "material_details": [
+    {
+      "image_texture_nodes": 4,
+      "images": [
+        "texture_diffuse_00.png",
+        "texture_metallic_00.png",
+        "texture_normal_00.png",
+        "texture_roughness_00.png"
+      ],
+      "name": "RO_source_PBR",
+      "node_count": 7,
+      "use_nodes": true
+    }
+  ],
+  "materials": [
+    "RO_source_PBR"
+  ],
+  "meshes": [
+    {
+      "boundary_edges": 0,
+      "connected_components": 1,
+      "data_name": "RO_Cuirass_Collar_Belt_Vials_Composite_Mesh.002",
+      "degenerate_faces": 2,
+      "edges": 297096,
+      "flat_polygons": 0,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "RO_source_PBR"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [
+        {
+          "name": "root",
+          "type": "ARMATURE"
+        }
+      ],
+      "name": "RO_Cuirass_Collar_Belt_Vials_Composite",
+      "non_manifold_edges": 0,
+      "polygons": 198064,
+      "refinement_modifiers": [],
+      "shape_keys": 0,
+      "smooth_polygon_ratio": 1.0,
+      "smooth_polygons": 198064,
+      "source_polygons": 198064,
+      "source_vertices": 99030,
+      "triangles": 198064,
+      "uv_layers": 1,
+      "vertex_groups": 43,
+      "vertices": 99030,
+      "weighted_vertices": 99030,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          -0.165347,
+          -0.195437,
+          1.025701
+        ],
+        [
+          0.167669,
+          0.082908,
+          1.454021
+        ]
+      ],
+      "zero_length_edges": 1
+    },
+    {
+      "boundary_edges": 0,
+      "connected_components": 1,
+      "data_name": "RO_Left_Greave_Boot_Source_Mesh.001",
+      "degenerate_faces": 2,
+      "edges": 126774,
+      "flat_polygons": 0,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "RO_source_PBR"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [
+        {
+          "name": "root",
+          "type": "ARMATURE"
+        }
+      ],
+      "name": "RO_Left_Greave_Boot_Source",
+      "non_manifold_edges": 0,
+      "polygons": 84516,
+      "refinement_modifiers": [],
+      "shape_keys": 0,
+      "smooth_polygon_ratio": 1.0,
+      "smooth_polygons": 84516,
+      "source_polygons": 84516,
+      "source_vertices": 42258,
+      "triangles": 84516,
+      "uv_layers": 1,
+      "vertex_groups": 19,
+      "vertices": 42258,
+      "weighted_vertices": 42258,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          0.062532,
+          -0.210678,
+          0.0
+        ],
+        [
+          0.209493,
+          0.058886,
+          0.389249
+        ]
+      ],
+      "zero_length_edges": 1
+    },
+    {
+      "boundary_edges": 0,
+      "connected_components": 1,
+      "data_name": "RO_Left_Pauldron_UpperArm_Source_Mesh.001",
+      "degenerate_faces": 2,
+      "edges": 85173,
+      "flat_polygons": 0,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "RO_source_PBR"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [
+        {
+          "name": "root",
+          "type": "ARMATURE"
+        }
+      ],
+      "name": "RO_Left_Pauldron_UpperArm_Source",
+      "non_manifold_edges": 0,
+      "polygons": 56782,
+      "refinement_modifiers": [],
+      "shape_keys": 0,
+      "smooth_polygon_ratio": 1.0,
+      "smooth_polygons": 56782,
+      "source_polygons": 56782,
+      "source_vertices": 28217,
+      "triangles": 56782,
+      "uv_layers": 1,
+      "vertex_groups": 20,
+      "vertices": 28217,
+      "weighted_vertices": 28217,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          0.102254,
+          -0.131698,
+          1.114172
+        ],
+        [
+          0.400136,
+          0.105606,
+          1.460048
+        ]
+      ],
+      "zero_length_edges": 1
+    },
+    {
+      "boundary_edges": 0,
+      "connected_components": 1,
+      "data_name": "RO_Left_Shoulder_Cape_Source_Mesh.002",
+      "degenerate_faces": 4,
+      "edges": 250539,
+      "flat_polygons": 0,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "RO_source_PBR"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [
+        {
+          "name": "root",
+          "type": "ARMATURE"
+        }
+      ],
+      "name": "RO_Left_Shoulder_Cape_Source",
+      "non_manifold_edges": 0,
+      "polygons": 167026,
+      "refinement_modifiers": [],
+      "shape_keys": 0,
+      "smooth_polygon_ratio": 1.0,
+      "smooth_polygons": 167026,
+      "source_polygons": 167026,
+      "source_vertices": 83511,
+      "triangles": 167026,
+      "uv_layers": 1,
+      "vertex_groups": 37,
+      "vertices": 83511,
+      "weighted_vertices": 83511,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          0.099189,
+          0.046107,
+          0.205239
+        ],
+        [
+          0.338123,
+          0.225407,
+          1.353696
+        ]
+      ],
+      "zero_length_edges": 2
+    },
+    {
+      "boundary_edges": 0,
+      "connected_components": 1,
+      "data_name": "RO_Left_Vambrace_Gauntlet_Source_Mesh.002",
+      "degenerate_faces": 2,
+      "edges": 89799,
+      "flat_polygons": 0,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "RO_source_PBR"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [
+        {
+          "name": "root",
+          "type": "ARMATURE"
+        }
+      ],
+      "name": "RO_Left_Vambrace_Gauntlet_Source",
+      "non_manifold_edges": 0,
+      "polygons": 59866,
+      "refinement_modifiers": [],
+      "shape_keys": 0,
+      "smooth_polygon_ratio": 1.0,
+      "smooth_polygons": 59866,
+      "source_polygons": 59866,
+      "source_vertices": 29935,
+      "triangles": 59866,
+      "uv_layers": 1,
+      "vertex_groups": 45,
+      "vertices": 29935,
+      "weighted_vertices": 29935,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          0.295071,
+          -0.117416,
+          0.830265
+        ],
+        [
+          0.657286,
+          0.040304,
+          1.207997
+        ]
+      ],
+      "zero_length_edges": 1
+    },
+    {
+      "boundary_edges": 0,
+      "connected_components": 1,
+      "data_name": "RO_Right_Greave_Boot_Source_Mesh.001",
+      "degenerate_faces": 2,
+      "edges": 126999,
+      "flat_polygons": 0,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "RO_source_PBR"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [
+        {
+          "name": "root",
+          "type": "ARMATURE"
+        }
+      ],
+      "name": "RO_Right_Greave_Boot_Source",
+      "non_manifold_edges": 0,
+      "polygons": 84666,
+      "refinement_modifiers": [],
+      "shape_keys": 0,
+      "smooth_polygon_ratio": 1.0,
+      "smooth_polygons": 84666,
+      "source_polygons": 84666,
+      "source_vertices": 42333,
+      "triangles": 84666,
+      "uv_layers": 1,
+      "vertex_groups": 19,
+      "vertices": 42333,
+      "weighted_vertices": 42333,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          -0.209493,
+          -0.210679,
+          5e-06
+        ],
+        [
+          -0.062533,
+          0.058886,
+          0.389249
+        ]
+      ],
+      "zero_length_edges": 1
+    },
+    {
+      "boundary_edges": 0,
+      "connected_components": 1,
+      "data_name": "RO_Right_Hip_Medical_Satchel_Source_Mesh.001",
+      "degenerate_faces": 0,
+      "edges": 54804,
+      "flat_polygons": 0,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "RO_source_PBR"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [
+        {
+          "name": "root",
+          "type": "ARMATURE"
+        }
+      ],
+      "name": "RO_Right_Hip_Medical_Satchel_Source",
+      "non_manifold_edges": 0,
+      "polygons": 36536,
+      "refinement_modifiers": [],
+      "shape_keys": 0,
+      "smooth_polygon_ratio": 1.0,
+      "smooth_polygons": 36536,
+      "source_polygons": 36536,
+      "source_vertices": 18270,
+      "triangles": 36536,
+      "uv_layers": 1,
+      "vertex_groups": 12,
+      "vertices": 18270,
+      "weighted_vertices": 18270,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          -0.2537,
+          -0.214208,
+          0.797617
+        ],
+        [
+          -0.080505,
+          -0.032008,
+          0.961369
+        ]
+      ],
+      "zero_length_edges": 0
+    },
+    {
+      "boundary_edges": 0,
+      "connected_components": 1,
+      "data_name": "RO_Right_Pauldron_UpperArm_Source_Mesh.002",
+      "degenerate_faces": 2,
+      "edges": 85194,
+      "flat_polygons": 0,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "RO_source_PBR"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [
+        {
+          "name": "root",
+          "type": "ARMATURE"
+        }
+      ],
+      "name": "RO_Right_Pauldron_UpperArm_Source",
+      "non_manifold_edges": 0,
+      "polygons": 56796,
+      "refinement_modifiers": [],
+      "shape_keys": 0,
+      "smooth_polygon_ratio": 1.0,
+      "smooth_polygons": 56796,
+      "source_polygons": 56796,
+      "source_vertices": 28224,
+      "triangles": 56796,
+      "uv_layers": 1,
+      "vertex_groups": 20,
+      "vertices": 28224,
+      "weighted_vertices": 28224,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          -0.400136,
+          -0.131697,
+          1.114171
+        ],
+        [
+          -0.102254,
+          0.105606,
+          1.460048
+        ]
+      ],
+      "zero_length_edges": 1
+    },
+    {
+      "boundary_edges": 0,
+      "connected_components": 1,
+      "data_name": "RO_Right_Vambrace_Gauntlet_Source_Mesh.001",
+      "degenerate_faces": 2,
+      "edges": 89832,
+      "flat_polygons": 0,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "RO_source_PBR"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [
+        {
+          "name": "root",
+          "type": "ARMATURE"
+        }
+      ],
+      "name": "RO_Right_Vambrace_Gauntlet_Source",
+      "non_manifold_edges": 0,
+      "polygons": 59888,
+      "refinement_modifiers": [],
+      "shape_keys": 0,
+      "smooth_polygon_ratio": 1.0,
+      "smooth_polygons": 59888,
+      "source_polygons": 59888,
+      "source_vertices": 29946,
+      "triangles": 59888,
+      "uv_layers": 1,
+      "vertex_groups": 45,
+      "vertices": 29946,
+      "weighted_vertices": 29946,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          -0.657287,
+          -0.117417,
+          0.830264
+        ],
+        [
+          -0.29507,
+          0.040304,
+          1.207999
+        ]
+      ],
+      "zero_length_edges": 1
+    },
+    {
+      "boundary_edges": 0,
+      "connected_components": 1,
+      "data_name": "RO_Surcoat_Tassets_Composite_Mesh.001",
+      "degenerate_faces": 8,
+      "edges": 1468779,
+      "flat_polygons": 0,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "RO_source_PBR"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [
+        {
+          "name": "root",
+          "type": "ARMATURE"
+        }
+      ],
+      "name": "RO_Surcoat_Tassets_Composite",
+      "non_manifold_edges": 0,
+      "polygons": 979186,
+      "refinement_modifiers": [],
+      "shape_keys": 0,
+      "smooth_polygon_ratio": 1.0,
+      "smooth_polygons": 979186,
+      "source_polygons": 979186,
+      "source_vertices": 485211,
+      "triangles": 979186,
+      "uv_layers": 1,
+      "vertex_groups": 30,
+      "vertices": 485211,
+      "weighted_vertices": 485211,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          -0.311581,
+          -0.225133,
+          0.171357
+        ],
+        [
+          0.314038,
+          0.163718,
+          1.052693
+        ]
+      ],
+      "zero_length_edges": 5
+    }
+  ],
+  "objects": [
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.333016,
+        0.428321,
+        0.278345
+      ],
+      "hidden_render": false,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "RO_Cuirass_Collar_Belt_Vials_Composite",
+      "parent": "root",
+      "rotation_euler": [
+        1.570797,
+        0.0,
+        -0.0
+      ],
+      "scale": [
+        76.5,
+        76.5,
+        76.5
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.146961,
+        0.389249,
+        0.269564
+      ],
+      "hidden_render": false,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "RO_Left_Greave_Boot_Source",
+      "parent": "root",
+      "rotation_euler": [
+        1.570797,
+        0.0,
+        -0.0
+      ],
+      "scale": [
+        76.5,
+        76.5,
+        76.5
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.16443,
+        0.304712,
+        0.237304
+      ],
+      "hidden_render": false,
+      "location": [
+        74.671761,
+        -7e-06,
+        11.138813
+      ],
+      "name": "RO_Left_Pauldron_UpperArm_Source",
+      "parent": "root",
+      "rotation_euler": [
+        1.570796,
+        -0.541052,
+        -0.0
+      ],
+      "scale": [
+        76.500008,
+        76.500008,
+        76.5
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.238934,
+        1.148457,
+        0.1793
+      ],
+      "hidden_render": false,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "RO_Left_Shoulder_Cape_Source",
+      "parent": "root",
+      "rotation_euler": [
+        1.570797,
+        0.0,
+        -0.0
+      ],
+      "scale": [
+        76.5,
+        76.5,
+        76.5
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.157141,
+        0.366799,
+        0.15772
+      ],
+      "hidden_render": false,
+      "location": [
+        93.05423,
+        -8e-06,
+        14.228667
+      ],
+      "name": "RO_Left_Vambrace_Gauntlet_Source",
+      "parent": "root",
+      "rotation_euler": [
+        1.570796,
+        -0.733038,
+        -0.0
+      ],
+      "scale": [
+        76.499992,
+        76.499992,
+        76.5
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.14696,
+        0.389243,
+        0.269564
+      ],
+      "hidden_render": false,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "RO_Right_Greave_Boot_Source",
+      "parent": "root",
+      "rotation_euler": [
+        1.570797,
+        0.0,
+        -0.0
+      ],
+      "scale": [
+        76.5,
+        76.5,
+        76.5
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.173195,
+        0.163751,
+        0.1822
+      ],
+      "hidden_render": false,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "RO_Right_Hip_Medical_Satchel_Source",
+      "parent": "root",
+      "rotation_euler": [
+        1.570797,
+        0.0,
+        -0.0
+      ],
+      "scale": [
+        76.5,
+        76.5,
+        76.5
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.16443,
+        0.304712,
+        0.237303
+      ],
+      "hidden_render": false,
+      "location": [
+        -74.671761,
+        7e-06,
+        11.138813
+      ],
+      "name": "RO_Right_Pauldron_UpperArm_Source",
+      "parent": "root",
+      "rotation_euler": [
+        1.570796,
+        0.541052,
+        -0.0
+      ],
+      "scale": [
+        76.500008,
+        76.500008,
+        76.5
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.157143,
+        0.3668,
+        0.157721
+      ],
+      "hidden_render": false,
+      "location": [
+        -93.05423,
+        8e-06,
+        14.228667
+      ],
+      "name": "RO_Right_Vambrace_Gauntlet_Source",
+      "parent": "root",
+      "rotation_euler": [
+        1.570796,
+        0.733038,
+        -0.0
+      ],
+      "scale": [
+        76.499992,
+        76.499992,
+        76.5
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.625619,
+        0.881336,
+        0.388851
+      ],
+      "hidden_render": false,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "RO_Surcoat_Tassets_Composite",
+      "parent": "root",
+      "rotation_euler": [
+        1.570797,
+        0.0,
+        -0.0
+      ],
+      "scale": [
+        76.5,
+        76.5,
+        76.5
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        1.055582,
+        0.563988,
+        1.581027
+      ],
+      "hidden_render": false,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "root",
+      "parent": null,
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        0.01,
+        0.01,
+        0.01
+      ],
+      "transform_is_finite": true,
+      "type": "ARMATURE"
+    }
+  ],
+  "scene": {
+    "bounds": {
+      "dimensions": [
+        1.314573,
+        0.45054,
+        1.460048
+      ],
+      "max": [
+        0.657286,
+        0.225407,
+        1.460048
+      ],
+      "min": [
+        -0.657287,
+        -0.225133,
+        0.0
+      ]
+    },
+    "fps": 25.0,
+    "frame_end": 250,
+    "frame_start": 1,
+    "name": "Scene"
+  },
+  "schema_version": 3,
+  "totals": {
+    "actions": 0,
+    "armatures": 1,
+    "bones": 341,
+    "boundary_edges": 0,
+    "cameras": 0,
+    "constraints": 0,
+    "degenerate_faces": 26,
+    "edges": 2674989,
+    "flat_polygons": 0,
+    "geometry_nodes_modifiers": 0,
+    "images": 4,
+    "invalid_vertices": 0,
+    "isolated_vertices": 0,
+    "lights": 0,
+    "materials": 1,
+    "mesh_objects": 10,
+    "missing_material_faces": 0,
+    "node_materials": 1,
+    "non_manifold_edges": 0,
+    "objects": 11,
+    "polygons": 1783326,
+    "refinement_modifiers": 0,
+    "rigid_body_objects": 0,
+    "shape_keys": 0,
+    "simulation_modifiers": 0,
+    "smooth_polygons": 1783326,
+    "textured_materials": 1,
+    "triangles": 1783326,
+    "uv_mapped_meshes": 10,
+    "vertices": 886935,
+    "weighted_meshes": 10,
+    "wire_edges": 0,
+    "zero_length_edges": 14
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "source": "Z:\\characters\\production\\character_pipeline\\wardrobe_core4\\astaroth_review\\astaroth_costume_rig_candidate_v006.blend",
+  "armature": "root",
+  "costume_meshes": [
+    "AS_Rodin_Costume_Composite"
+  ],
+  "costume_vertices": 999975,
+  "fbx": "Astaroth_Costume_Rig_Candidate.fbx",
+  "pose_frame": 1,
+  "diagnostic_body_in_fbx": false
+}

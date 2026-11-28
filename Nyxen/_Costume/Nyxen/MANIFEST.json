@@ -1,0 +1,44 @@
+{
+  "character": "Nyxen",
+  "classification": "Rigged costume candidate; pose and collision acceptance pending",
+  "status": "Shoulder and arm break through fused cuirass/sleeve/cloak. Motion fit is not approved.",
+  "fbx_validation": {
+    "armatures": 1,
+    "bones": 341,
+    "weighted_costume_meshes": 13,
+    "triangles": 2000000,
+    "missing_material_faces": 0
+  },
+  "files": {
+    "Nyxen_Costume_Rig_Candidate.fbx": {
+      "bytes": 136705484,
+      "sha256": "6a42e640adf6586ee161eb8f3553f27bd161c1599624f51cfc9b81193b882039"
+    },
+    "Nyxen_Rigged_Review.blend": {
+      "bytes": 135621775,
+      "sha256": "c19eedf6d3d0baa9f4facb8297ebc1c7b1cc1c22d49f6ac1fd910757b90586b8"
+    },
+    "Nyxen_Pose_Review.png": {
+      "bytes": 872819,
+      "sha256": "bb4a2c4fa60a7147a4cf569b54ac86d440a715c542bcf848bdf82deaac452a3d"
+    },
+    "Textures/texture_diffuse_00.png": {
+      "bytes": 15376453,
+      "sha256": "1401ad21ac5df4da2c3d6e54d677983fe2cf49c75329130ac1cfed44759a9bda"
+    },
+    "Textures/texture_metallic_00.png": {
+      "bytes": 2899349,
+      "sha256": "e47f0ff0e5e794e17bf6cda3b6bc54df1c29e9a9b31ae17d30bef655b66bf18d"
+    },
+    "Textures/texture_roughness_00.png": {
+      "bytes": 4208231,
+      "sha256": "9d661ad627aaffc177c8b123021eff14cd53080989ec072ea7aa9a6f6297566a"
+    },
+    "Textures/texture_normal_00.png": {
+      "bytes": 2790727,
+      "sha256": "a466c9fe32162e16ccb4f214b8c2383c3f6b47b3d585b068e00295672ba633a9"
+    }
+  },
+  "source_folder": "Z:\\Rodin_Character_Models\\Nyxen\\_Costume\\US_armor",
+  "workflow": "FBX contains costume meshes and MetaHuman armature; diagnostic body excluded. Blender scene retains body for fit review. Texture maps are copied separately."
+}

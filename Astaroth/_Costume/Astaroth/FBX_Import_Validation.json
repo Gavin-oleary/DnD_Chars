@@ -1,0 +1,217 @@
+{
+  "actions": [],
+  "blender": {
+    "background": true,
+    "build_hash": "02f0899d78e3",
+    "version": "5.3.0",
+    "version_tuple": [
+      5,
+      3,
+      0
+    ]
+  },
+  "hard_gate_pass": true,
+  "input": "Z:\\characters\\production\\character_pipeline\\wardrobe_core4\\final_candidates\\Astaroth\\Astaroth_Costume_Rig_Candidate.fbx",
+  "issues": [
+    {
+      "code": "degenerate_faces",
+      "count": 10,
+      "severity": "warning"
+    },
+    {
+      "code": "zero_length_edges",
+      "count": 5,
+      "severity": "warning"
+    }
+  ],
+  "material_details": [
+    {
+      "image_texture_nodes": 4,
+      "images": [
+        "texture_diffuse.png",
+        "texture_metallic.png",
+        "texture_normal.png",
+        "texture_roughness.png"
+      ],
+      "name": "AS_Rodin_Costume_PBR",
+      "node_count": 7,
+      "use_nodes": true
+    }
+  ],
+  "materials": [
+    "AS_Rodin_Costume_PBR"
+  ],
+  "meshes": [
+    {
+      "boundary_edges": 0,
+      "connected_components": 1,
+      "data_name": "AS_Rodin_Costume_2M_Mesh.001",
+      "degenerate_faces": 10,
+      "edges": 2999991,
+      "flat_polygons": 0,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "AS_Rodin_Costume_PBR"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [
+        {
+          "name": "root",
+          "type": "ARMATURE"
+        }
+      ],
+      "name": "AS_Rodin_Costume_Composite",
+      "non_manifold_edges": 0,
+      "polygons": 1999994,
+      "refinement_modifiers": [],
+      "shape_keys": 0,
+      "smooth_polygon_ratio": 1.0,
+      "smooth_polygons": 1999994,
+      "source_polygons": 1999994,
+      "source_vertices": 999975,
+      "triangles": 1999994,
+      "uv_layers": 1,
+      "vertex_groups": 111,
+      "vertices": 999975,
+      "weighted_vertices": 999975,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          -0.362772,
+          -0.262683,
+          0.0
+        ],
+        [
+          0.364026,
+          0.256166,
+          1.530398
+        ]
+      ],
+      "zero_length_edges": 5
+    }
+  ],
+  "objects": [
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.726799,
+        1.530398,
+        0.518848
+      ],
+      "hidden_render": false,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "AS_Rodin_Costume_Composite",
+      "parent": "root",
+      "rotation_euler": [
+        1.570797,
+        0.0,
+        -0.0
+      ],
+      "scale": [
+        80.699989,
+        80.699989,
+        80.699989
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        1.16284,
+        0.571526,
+        1.692147
+      ],
+      "hidden_render": false,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "root",
+      "parent": null,
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        0.01,
+        0.01,
+        0.01
+      ],
+      "transform_is_finite": true,
+      "type": "ARMATURE"
+    }
+  ],
+  "scene": {
+    "bounds": {
+      "dimensions": [
+        0.726798,
+        0.518849,
+        1.530398
+      ],
+      "max": [
+        0.364026,
+        0.256166,
+        1.530398
+      ],
+      "min": [
+        -0.362772,
+        -0.262683,
+        0.0
+      ]
+    },
+    "fps": 25.0,
+    "frame_end": 250,
+    "frame_start": 1,
+    "name": "Scene"
+  },
+  "schema_version": 3,
+  "totals": {
+    "actions": 0,
+    "armatures": 1,
+    "bones": 341,
+    "boundary_edges": 0,
+    "cameras": 0,
+    "constraints": 0,
+    "degenerate_faces": 10,
+    "edges": 2999991,
+    "flat_polygons": 0,
+    "geometry_nodes_modifiers": 0,
+    "images": 4,
+    "invalid_vertices": 0,
+    "isolated_vertices": 0,
+    "lights": 0,
+    "materials": 1,
+    "mesh_objects": 1,
+    "missing_material_faces": 0,
+    "node_materials": 1,
+    "non_manifold_edges": 0,
+    "objects": 2,
+    "polygons": 1999994,
+    "refinement_modifiers": 0,
+    "rigid_body_objects": 0,
+    "shape_keys": 0,
+    "simulation_modifiers": 0,
+    "smooth_polygons": 1999994,
+    "textured_materials": 1,
+    "triangles": 1999994,
+    "uv_mapped_meshes": 1,
+    "vertices": 999975,
+    "weighted_meshes": 1,
+    "wire_edges": 0,
+    "zero_length_edges": 5
+  }
+}

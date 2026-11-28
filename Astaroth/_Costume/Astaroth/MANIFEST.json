@@ -1,0 +1,44 @@
+{
+  "character": "Astaroth",
+  "classification": "Rigged costume candidate; pose and collision acceptance pending",
+  "status": "Downward sleeves do not track A-pose arms; all outfit parts are fused. Staff absent. Motion fit is not approved.",
+  "fbx_validation": {
+    "armatures": 1,
+    "bones": 341,
+    "weighted_costume_meshes": 1,
+    "triangles": 1999994,
+    "missing_material_faces": 0
+  },
+  "files": {
+    "Astaroth_Costume_Rig_Candidate.fbx": {
+      "bytes": 117580364,
+      "sha256": "c1d892a371db9885b7118132d1ed25632570eaa3de8a582b72d730e98abe53a9"
+    },
+    "Astaroth_Rigged_Review.blend": {
+      "bytes": 118056069,
+      "sha256": "11dd6f8d48d186c2dc02a63ac1fcc8c446683342dc2330f374ce9a18f06c8443"
+    },
+    "Astaroth_Pose_Review.png": {
+      "bytes": 802398,
+      "sha256": "d55e65a7d26368794a482003949927489f8dbe275bdef85863aa2119846cb5eb"
+    },
+    "Textures/texture_diffuse.png": {
+      "bytes": 14612024,
+      "sha256": "7dc48aed652c5118a3ba6d769ec2c06deee7152440907f012fe1b792991247fa"
+    },
+    "Textures/texture_metallic.png": {
+      "bytes": 734540,
+      "sha256": "f919735157a54091cbc2b9590b48335676d125e89727fdd2f6093812083ddc3d"
+    },
+    "Textures/texture_roughness.png": {
+      "bytes": 1315360,
+      "sha256": "55f9bb5d7379ba26599d259fcf0ad49c6cbc7955440241168a3604e9478a8f9a"
+    },
+    "Textures/texture_normal.png": {
+      "bytes": 3180677,
+      "sha256": "f75555a2748ce4dfd14eb9124cb99bbd0c52808e46070bbe939b167d3eecfd52"
+    }
+  },
+  "source_folder": "Z:\\Rodin_Character_Models\\Astaroth\\_Costume\\2M_OBJ",
+  "workflow": "FBX contains costume meshes and MetaHuman armature; diagnostic body excluded. Blender scene retains body for fit review. Texture maps are copied separately."
+}

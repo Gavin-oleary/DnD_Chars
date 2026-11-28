@@ -1,0 +1,48 @@
+{
+  "character": "Agmundr",
+  "classification": "Rigged costume candidate; pose and collision acceptance pending",
+  "status": "Forearm-to-upper-arm gap remains; fur mantle and axe are fused. Motion fit is not approved.",
+  "fbx_validation": {
+    "armatures": 1,
+    "bones": 341,
+    "weighted_costume_meshes": 11,
+    "triangles": 2000000,
+    "missing_material_faces": 0
+  },
+  "files": {
+    "Agmundr_Costume_Rig_Candidate.fbx": {
+      "bytes": 141323308,
+      "sha256": "302eabc0161abd3ea4db5ddaed1956ac18e5902f0c6f4bb82a9636fddac92266"
+    },
+    "Agmundr_Rigged_Review.blend": {
+      "bytes": 141725324,
+      "sha256": "5ced033b2494dbf00717fec5dd1b077d46414aaaa665a36d8ec17cad906a9516"
+    },
+    "Agmundr_Pose_Review.png": {
+      "bytes": 954339,
+      "sha256": "84f791030da1e74089013ac7cecc312163ce6379bdf044a2330d747b61327aed"
+    },
+    "Agmundr_BodyMask_Motion_Review.blend": {
+      "bytes": 141729608,
+      "sha256": "b10a6037eda2aff39f924028d2c21cd5648aa162c13f7746265bc3551d2e85af"
+    },
+    "Textures/texture_diffuse_00.png": {
+      "bytes": 19436855,
+      "sha256": "22bc83af7515bb29c99664942edebb83259737363d2c805aefee7c425a5035e5"
+    },
+    "Textures/texture_metallic_00.png": {
+      "bytes": 3982414,
+      "sha256": "912284aff2eb8aaeb6f52f0739abd7d3f67379499d6dc28b0132071726641c32"
+    },
+    "Textures/texture_roughness_00.png": {
+      "bytes": 4329057,
+      "sha256": "d0d563708f5bba4f49ff9bda0eab643befc0e21fcceba4a593e9613b9822f138"
+    },
+    "Textures/texture_normal_00.png": {
+      "bytes": 5302495,
+      "sha256": "407309da13c76d985eb85c21b1801a54686adb60621122172057f698372d8013"
+    }
+  },
+  "source_folder": "Z:\\Rodin_Character_Models\\Agmundr\\_costume\\OBJ_2M_BANG",
+  "workflow": "FBX contains costume meshes and MetaHuman armature; diagnostic body excluded. Blender scene retains body for fit review. Texture maps are copied separately."
+}

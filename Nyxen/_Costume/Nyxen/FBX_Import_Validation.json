@@ -1,0 +1,1165 @@
+{
+  "actions": [],
+  "blender": {
+    "background": true,
+    "build_hash": "02f0899d78e3",
+    "version": "5.3.0",
+    "version_tuple": [
+      5,
+      3,
+      0
+    ]
+  },
+  "hard_gate_pass": true,
+  "input": "Z:\\characters\\production\\character_pipeline\\wardrobe_core4\\final_candidates\\Nyxen\\Nyxen_Costume_Rig_Candidate.fbx",
+  "issues": [
+    {
+      "code": "degenerate_faces",
+      "count": 18,
+      "severity": "warning"
+    },
+    {
+      "code": "zero_length_edges",
+      "count": 9,
+      "severity": "warning"
+    }
+  ],
+  "material_details": [
+    {
+      "image_texture_nodes": 4,
+      "images": [
+        "texture_diffuse_00.png",
+        "texture_metallic_00.png",
+        "texture_normal_00.png",
+        "texture_roughness_00.png"
+      ],
+      "name": "NY_source_PBR",
+      "node_count": 7,
+      "use_nodes": true
+    }
+  ],
+  "materials": [
+    "NY_source_PBR"
+  ],
+  "meshes": [
+    {
+      "boundary_edges": 0,
+      "connected_components": 1,
+      "data_name": "NY_Left_Boot_Source_Mesh.002",
+      "degenerate_faces": 0,
+      "edges": 85962,
+      "flat_polygons": 0,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "NY_source_PBR"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [
+        {
+          "name": "root",
+          "type": "ARMATURE"
+        }
+      ],
+      "name": "NY_Left_Boot_Source",
+      "non_manifold_edges": 0,
+      "polygons": 57308,
+      "refinement_modifiers": [],
+      "shape_keys": 0,
+      "smooth_polygon_ratio": 1.0,
+      "smooth_polygons": 57308,
+      "source_polygons": 57308,
+      "source_vertices": 28656,
+      "triangles": 57308,
+      "uv_layers": 1,
+      "vertex_groups": 15,
+      "vertices": 28656,
+      "weighted_vertices": 28656,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          0.086345,
+          -0.201464,
+          0.0
+        ],
+        [
+          0.209123,
+          0.086125,
+          0.184467
+        ]
+      ],
+      "zero_length_edges": 0
+    },
+    {
+      "boundary_edges": 0,
+      "connected_components": 1,
+      "data_name": "NY_Left_Hip_Mask_Source_Mesh.002",
+      "degenerate_faces": 0,
+      "edges": 21135,
+      "flat_polygons": 0,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "NY_source_PBR"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [
+        {
+          "name": "root",
+          "type": "ARMATURE"
+        }
+      ],
+      "name": "NY_Left_Hip_Mask_Source",
+      "non_manifold_edges": 0,
+      "polygons": 14090,
+      "refinement_modifiers": [],
+      "shape_keys": 0,
+      "smooth_polygon_ratio": 1.0,
+      "smooth_polygons": 14090,
+      "source_polygons": 14090,
+      "source_vertices": 7043,
+      "triangles": 14090,
+      "uv_layers": 1,
+      "vertex_groups": 13,
+      "vertices": 7043,
+      "weighted_vertices": 7043,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          0.045641,
+          -0.209409,
+          0.863546
+        ],
+        [
+          0.207579,
+          -0.11109,
+          1.024859
+        ]
+      ],
+      "zero_length_edges": 0
+    },
+    {
+      "boundary_edges": 0,
+      "connected_components": 1,
+      "data_name": "NY_Left_Knee_Strap_Source_Mesh.002",
+      "degenerate_faces": 0,
+      "edges": 43512,
+      "flat_polygons": 0,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "NY_source_PBR"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [
+        {
+          "name": "root",
+          "type": "ARMATURE"
+        }
+      ],
+      "name": "NY_Left_Knee_Strap_Source",
+      "non_manifold_edges": 0,
+      "polygons": 29008,
+      "refinement_modifiers": [],
+      "shape_keys": 0,
+      "smooth_polygon_ratio": 1.0,
+      "smooth_polygons": 29008,
+      "source_polygons": 29008,
+      "source_vertices": 14506,
+      "triangles": 29008,
+      "uv_layers": 1,
+      "vertex_groups": 6,
+      "vertices": 14506,
+      "weighted_vertices": 14506,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          0.061529,
+          -0.063162,
+          0.314471
+        ],
+        [
+          0.211429,
+          0.091684,
+          0.467955
+        ]
+      ],
+      "zero_length_edges": 0
+    },
+    {
+      "boundary_edges": 0,
+      "connected_components": 1,
+      "data_name": "NY_Left_Side_Accessory_Source_Mesh.002",
+      "degenerate_faces": 0,
+      "edges": 31326,
+      "flat_polygons": 0,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "NY_source_PBR"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [
+        {
+          "name": "root",
+          "type": "ARMATURE"
+        }
+      ],
+      "name": "NY_Left_Side_Accessory_Source",
+      "non_manifold_edges": 0,
+      "polygons": 20884,
+      "refinement_modifiers": [],
+      "shape_keys": 0,
+      "smooth_polygon_ratio": 1.0,
+      "smooth_polygons": 20884,
+      "source_polygons": 20884,
+      "source_vertices": 10444,
+      "triangles": 20884,
+      "uv_layers": 1,
+      "vertex_groups": 11,
+      "vertices": 10444,
+      "weighted_vertices": 10444,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          0.233912,
+          -0.120287,
+          0.959586
+        ],
+        [
+          0.335278,
+          -0.008797,
+          1.084156
+        ]
+      ],
+      "zero_length_edges": 0
+    },
+    {
+      "boundary_edges": 0,
+      "connected_components": 1,
+      "data_name": "NY_Left_Trouser_Greave_Source_Mesh.002",
+      "degenerate_faces": 2,
+      "edges": 221838,
+      "flat_polygons": 0,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "NY_source_PBR"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [
+        {
+          "name": "root",
+          "type": "ARMATURE"
+        }
+      ],
+      "name": "NY_Left_Trouser_Greave_Source",
+      "non_manifold_edges": 0,
+      "polygons": 147892,
+      "refinement_modifiers": [],
+      "shape_keys": 0,
+      "smooth_polygon_ratio": 1.0,
+      "smooth_polygons": 147892,
+      "source_polygons": 147892,
+      "source_vertices": 73948,
+      "triangles": 147892,
+      "uv_layers": 1,
+      "vertex_groups": 26,
+      "vertices": 73948,
+      "weighted_vertices": 73948,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          -0.002245,
+          -0.12502,
+          0.130377
+        ],
+        [
+          0.19407,
+          0.082768,
+          0.949872
+        ]
+      ],
+      "zero_length_edges": 1
+    },
+    {
+      "boundary_edges": 0,
+      "connected_components": 1,
+      "data_name": "NY_Left_Vambrace_Source_Mesh.002",
+      "degenerate_faces": 0,
+      "edges": 67872,
+      "flat_polygons": 0,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "NY_source_PBR"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [
+        {
+          "name": "root",
+          "type": "ARMATURE"
+        }
+      ],
+      "name": "NY_Left_Vambrace_Source",
+      "non_manifold_edges": 0,
+      "polygons": 45248,
+      "refinement_modifiers": [],
+      "shape_keys": 0,
+      "smooth_polygon_ratio": 1.0,
+      "smooth_polygons": 45248,
+      "source_polygons": 45248,
+      "source_vertices": 22626,
+      "triangles": 45248,
+      "uv_layers": 1,
+      "vertex_groups": 20,
+      "vertices": 22626,
+      "weighted_vertices": 22626,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          0.200317,
+          -0.097641,
+          1.02206
+        ],
+        [
+          0.329906,
+          0.04861,
+          1.314479
+        ]
+      ],
+      "zero_length_edges": 0
+    },
+    {
+      "boundary_edges": 0,
+      "connected_components": 1,
+      "data_name": "NY_Mantle_Cuirass_Collar_Composite_Mesh.002",
+      "degenerate_faces": 0,
+      "edges": 1403922,
+      "flat_polygons": 0,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "NY_source_PBR"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [
+        {
+          "name": "root",
+          "type": "ARMATURE"
+        }
+      ],
+      "name": "NY_Mantle_Cuirass_Collar_Composite",
+      "non_manifold_edges": 0,
+      "polygons": 935948,
+      "refinement_modifiers": [],
+      "shape_keys": 0,
+      "smooth_polygon_ratio": 1.0,
+      "smooth_polygons": 935948,
+      "source_polygons": 935948,
+      "source_vertices": 467946,
+      "triangles": 935948,
+      "uv_layers": 1,
+      "vertex_groups": 75,
+      "vertices": 467946,
+      "weighted_vertices": 467946,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          -0.362265,
+          -0.167259,
+          0.06982
+        ],
+        [
+          0.357486,
+          0.210153,
+          1.838204
+        ]
+      ],
+      "zero_length_edges": 0
+    },
+    {
+      "boundary_edges": 0,
+      "connected_components": 1,
+      "data_name": "NY_Right_Boot_Source_Mesh.002",
+      "degenerate_faces": 0,
+      "edges": 86055,
+      "flat_polygons": 0,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "NY_source_PBR"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [
+        {
+          "name": "root",
+          "type": "ARMATURE"
+        }
+      ],
+      "name": "NY_Right_Boot_Source",
+      "non_manifold_edges": 0,
+      "polygons": 57370,
+      "refinement_modifiers": [],
+      "shape_keys": 0,
+      "smooth_polygon_ratio": 1.0,
+      "smooth_polygons": 57370,
+      "source_polygons": 57370,
+      "source_vertices": 28687,
+      "triangles": 57370,
+      "uv_layers": 1,
+      "vertex_groups": 14,
+      "vertices": 28687,
+      "weighted_vertices": 28687,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          -0.209122,
+          -0.201463,
+          0.0
+        ],
+        [
+          -0.086345,
+          0.086125,
+          0.184467
+        ]
+      ],
+      "zero_length_edges": 0
+    },
+    {
+      "boundary_edges": 0,
+      "connected_components": 1,
+      "data_name": "NY_Right_Knee_Strap_Source_Mesh.002",
+      "degenerate_faces": 0,
+      "edges": 43524,
+      "flat_polygons": 0,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "NY_source_PBR"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [
+        {
+          "name": "root",
+          "type": "ARMATURE"
+        }
+      ],
+      "name": "NY_Right_Knee_Strap_Source",
+      "non_manifold_edges": 0,
+      "polygons": 29016,
+      "refinement_modifiers": [],
+      "shape_keys": 0,
+      "smooth_polygon_ratio": 1.0,
+      "smooth_polygons": 29016,
+      "source_polygons": 29016,
+      "source_vertices": 14510,
+      "triangles": 29016,
+      "uv_layers": 1,
+      "vertex_groups": 6,
+      "vertices": 14510,
+      "weighted_vertices": 14510,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          -0.211427,
+          -0.063162,
+          0.314471
+        ],
+        [
+          -0.061529,
+          0.091684,
+          0.467955
+        ]
+      ],
+      "zero_length_edges": 0
+    },
+    {
+      "boundary_edges": 0,
+      "connected_components": 1,
+      "data_name": "NY_Right_Side_Accessory_Source_Mesh.002",
+      "degenerate_faces": 0,
+      "edges": 31377,
+      "flat_polygons": 0,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "NY_source_PBR"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [
+        {
+          "name": "root",
+          "type": "ARMATURE"
+        }
+      ],
+      "name": "NY_Right_Side_Accessory_Source",
+      "non_manifold_edges": 0,
+      "polygons": 20918,
+      "refinement_modifiers": [],
+      "shape_keys": 0,
+      "smooth_polygon_ratio": 1.0,
+      "smooth_polygons": 20918,
+      "source_polygons": 20918,
+      "source_vertices": 10461,
+      "triangles": 20918,
+      "uv_layers": 1,
+      "vertex_groups": 11,
+      "vertices": 10461,
+      "weighted_vertices": 10461,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          -0.335278,
+          -0.120287,
+          0.959586
+        ],
+        [
+          -0.233913,
+          -0.008797,
+          1.084156
+        ]
+      ],
+      "zero_length_edges": 0
+    },
+    {
+      "boundary_edges": 0,
+      "connected_components": 1,
+      "data_name": "NY_Right_Trouser_Greave_Source_Mesh.002",
+      "degenerate_faces": 2,
+      "edges": 221946,
+      "flat_polygons": 0,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "NY_source_PBR"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [
+        {
+          "name": "root",
+          "type": "ARMATURE"
+        }
+      ],
+      "name": "NY_Right_Trouser_Greave_Source",
+      "non_manifold_edges": 0,
+      "polygons": 147964,
+      "refinement_modifiers": [],
+      "shape_keys": 0,
+      "smooth_polygon_ratio": 1.0,
+      "smooth_polygons": 147964,
+      "source_polygons": 147964,
+      "source_vertices": 73984,
+      "triangles": 147964,
+      "uv_layers": 1,
+      "vertex_groups": 27,
+      "vertices": 73984,
+      "weighted_vertices": 73984,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          -0.194071,
+          -0.125021,
+          0.130377
+        ],
+        [
+          0.002238,
+          0.082768,
+          0.949872
+        ]
+      ],
+      "zero_length_edges": 1
+    },
+    {
+      "boundary_edges": 0,
+      "connected_components": 1,
+      "data_name": "NY_Right_Vambrace_Source_Mesh.002",
+      "degenerate_faces": 0,
+      "edges": 67890,
+      "flat_polygons": 0,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "NY_source_PBR"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [
+        {
+          "name": "root",
+          "type": "ARMATURE"
+        }
+      ],
+      "name": "NY_Right_Vambrace_Source",
+      "non_manifold_edges": 0,
+      "polygons": 45260,
+      "refinement_modifiers": [],
+      "shape_keys": 0,
+      "smooth_polygon_ratio": 1.0,
+      "smooth_polygons": 45260,
+      "source_polygons": 45260,
+      "source_vertices": 22632,
+      "triangles": 45260,
+      "uv_layers": 1,
+      "vertex_groups": 20,
+      "vertices": 22632,
+      "weighted_vertices": 22632,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          -0.329905,
+          -0.097642,
+          1.02206
+        ],
+        [
+          -0.200316,
+          0.04861,
+          1.31448
+        ]
+      ],
+      "zero_length_edges": 0
+    },
+    {
+      "boundary_edges": 0,
+      "connected_components": 1,
+      "data_name": "NY_Waist_Tabard_HipScales_Composite_Mesh.002",
+      "degenerate_faces": 14,
+      "edges": 673641,
+      "flat_polygons": 0,
+      "invalid_vertices": 0,
+      "isolated_vertices": 0,
+      "material_slots": [
+        "NY_source_PBR"
+      ],
+      "missing_material_faces": 0,
+      "modifiers": [
+        {
+          "name": "root",
+          "type": "ARMATURE"
+        }
+      ],
+      "name": "NY_Waist_Tabard_HipScales_Composite",
+      "non_manifold_edges": 0,
+      "polygons": 449094,
+      "refinement_modifiers": [],
+      "shape_keys": 0,
+      "smooth_polygon_ratio": 1.0,
+      "smooth_polygons": 449094,
+      "source_polygons": 449094,
+      "source_vertices": 224531,
+      "triangles": 449094,
+      "uv_layers": 1,
+      "vertex_groups": 35,
+      "vertices": 224531,
+      "weighted_vertices": 224531,
+      "wire_edges": 0,
+      "world_bounds": [
+        [
+          -0.213549,
+          -0.192023,
+          0.268769
+        ],
+        [
+          0.210929,
+          0.114445,
+          1.321388
+        ]
+      ],
+      "zero_length_edges": 7
+    }
+  ],
+  "objects": [
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.122778,
+        0.184467,
+        0.287589
+      ],
+      "hidden_render": false,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "NY_Left_Boot_Source",
+      "parent": "root",
+      "rotation_euler": [
+        1.570797,
+        -0.0,
+        -0.0
+      ],
+      "scale": [
+        89.5,
+        89.5,
+        89.5
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.161938,
+        0.161312,
+        0.098318
+      ],
+      "hidden_render": false,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "NY_Left_Hip_Mask_Source",
+      "parent": "root",
+      "rotation_euler": [
+        1.570797,
+        -0.0,
+        -0.0
+      ],
+      "scale": [
+        89.5,
+        89.5,
+        89.5
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.1499,
+        0.153484,
+        0.154846
+      ],
+      "hidden_render": false,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "NY_Left_Knee_Strap_Source",
+      "parent": "root",
+      "rotation_euler": [
+        1.570797,
+        -0.0,
+        -0.0
+      ],
+      "scale": [
+        89.5,
+        89.5,
+        89.5
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.101366,
+        0.124571,
+        0.11149
+      ],
+      "hidden_render": false,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "NY_Left_Side_Accessory_Source",
+      "parent": "root",
+      "rotation_euler": [
+        1.570797,
+        -0.0,
+        -0.0
+      ],
+      "scale": [
+        89.5,
+        89.5,
+        89.5
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.196315,
+        0.819495,
+        0.207788
+      ],
+      "hidden_render": false,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "NY_Left_Trouser_Greave_Source",
+      "parent": "root",
+      "rotation_euler": [
+        1.570797,
+        -0.0,
+        -0.0
+      ],
+      "scale": [
+        89.5,
+        89.5,
+        89.5
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.129589,
+        0.29242,
+        0.146251
+      ],
+      "hidden_render": false,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "NY_Left_Vambrace_Source",
+      "parent": "root",
+      "rotation_euler": [
+        1.570797,
+        -0.0,
+        -0.0
+      ],
+      "scale": [
+        89.5,
+        89.5,
+        89.5
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.719751,
+        1.768384,
+        0.377412
+      ],
+      "hidden_render": false,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "NY_Mantle_Cuirass_Collar_Composite",
+      "parent": "root",
+      "rotation_euler": [
+        1.570797,
+        -0.0,
+        -0.0
+      ],
+      "scale": [
+        89.5,
+        89.5,
+        89.5
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.122777,
+        0.184467,
+        0.287588
+      ],
+      "hidden_render": false,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "NY_Right_Boot_Source",
+      "parent": "root",
+      "rotation_euler": [
+        1.570797,
+        -0.0,
+        -0.0
+      ],
+      "scale": [
+        89.5,
+        89.5,
+        89.5
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.149898,
+        0.153484,
+        0.154846
+      ],
+      "hidden_render": false,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "NY_Right_Knee_Strap_Source",
+      "parent": "root",
+      "rotation_euler": [
+        1.570797,
+        -0.0,
+        -0.0
+      ],
+      "scale": [
+        89.5,
+        89.5,
+        89.5
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.101365,
+        0.124571,
+        0.11149
+      ],
+      "hidden_render": false,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "NY_Right_Side_Accessory_Source",
+      "parent": "root",
+      "rotation_euler": [
+        1.570797,
+        -0.0,
+        -0.0
+      ],
+      "scale": [
+        89.5,
+        89.5,
+        89.5
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.196309,
+        0.819495,
+        0.207789
+      ],
+      "hidden_render": false,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "NY_Right_Trouser_Greave_Source",
+      "parent": "root",
+      "rotation_euler": [
+        1.570797,
+        -0.0,
+        -0.0
+      ],
+      "scale": [
+        89.5,
+        89.5,
+        89.5
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.129589,
+        0.29242,
+        0.146252
+      ],
+      "hidden_render": false,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "NY_Right_Vambrace_Source",
+      "parent": "root",
+      "rotation_euler": [
+        1.570797,
+        -0.0,
+        -0.0
+      ],
+      "scale": [
+        89.5,
+        89.5,
+        89.5
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        0.424478,
+        1.052619,
+        0.306469
+      ],
+      "hidden_render": false,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "NY_Waist_Tabard_HipScales_Composite",
+      "parent": "root",
+      "rotation_euler": [
+        1.570797,
+        -0.0,
+        -0.0
+      ],
+      "scale": [
+        89.5,
+        89.5,
+        89.5
+      ],
+      "transform_is_finite": true,
+      "type": "MESH"
+    },
+    {
+      "action": null,
+      "collections": [
+        "Scene Collection"
+      ],
+      "dimensions": [
+        1.27581,
+        0.605622,
+        1.87542
+      ],
+      "hidden_render": false,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "name": "root",
+      "parent": null,
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "scale": [
+        0.01,
+        0.01,
+        0.01
+      ],
+      "transform_is_finite": true,
+      "type": "ARMATURE"
+    }
+  ],
+  "scene": {
+    "bounds": {
+      "dimensions": [
+        0.719751,
+        0.419562,
+        1.838204
+      ],
+      "max": [
+        0.357486,
+        0.210153,
+        1.838204
+      ],
+      "min": [
+        -0.362265,
+        -0.209409,
+        0.0
+      ]
+    },
+    "fps": 25.0,
+    "frame_end": 250,
+    "frame_start": 1,
+    "name": "Scene"
+  },
+  "schema_version": 3,
+  "totals": {
+    "actions": 0,
+    "armatures": 1,
+    "bones": 341,
+    "boundary_edges": 0,
+    "cameras": 0,
+    "constraints": 0,
+    "degenerate_faces": 18,
+    "edges": 3000000,
+    "flat_polygons": 0,
+    "geometry_nodes_modifiers": 0,
+    "images": 4,
+    "invalid_vertices": 0,
+    "isolated_vertices": 0,
+    "lights": 0,
+    "materials": 1,
+    "mesh_objects": 13,
+    "missing_material_faces": 0,
+    "node_materials": 1,
+    "non_manifold_edges": 0,
+    "objects": 14,
+    "polygons": 2000000,
+    "refinement_modifiers": 0,
+    "rigid_body_objects": 0,
+    "shape_keys": 0,
+    "simulation_modifiers": 0,
+    "smooth_polygons": 2000000,
+    "textured_materials": 1,
+    "triangles": 2000000,
+    "uv_mapped_meshes": 13,
+    "vertices": 999974,
+    "weighted_meshes": 13,
+    "wire_edges": 0,
+    "zero_length_edges": 9
+  }
+}

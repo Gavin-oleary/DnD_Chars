@@ -1,0 +1,20 @@
+{
+  "source": "Z:\\characters\\production\\character_pipeline\\wardrobe_core4\\rose_rodin_review\\rose_costume_rig_candidate_v007.blend",
+  "armature": "root",
+  "costume_meshes": [
+    "RO_Right_Hip_Medical_Satchel_Source",
+    "RO_Surcoat_Tassets_Composite",
+    "RO_Left_Shoulder_Cape_Source",
+    "RO_Cuirass_Collar_Belt_Vials_Composite",
+    "RO_Right_Greave_Boot_Source",
+    "RO_Left_Greave_Boot_Source",
+    "RO_Right_Pauldron_UpperArm_Source",
+    "RO_Left_Pauldron_UpperArm_Source",
+    "RO_Left_Vambrace_Gauntlet_Source",
+    "RO_Right_Vambrace_Gauntlet_Source"
+  ],
+  "costume_vertices": 886935,
+  "fbx": "Rose_Costume_Rig_Candidate.fbx",
+  "pose_frame": 1,
+  "diagnostic_body_in_fbx": false
+}

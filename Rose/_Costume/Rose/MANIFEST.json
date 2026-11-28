@@ -1,0 +1,48 @@
+{
+  "character": "Rose",
+  "classification": "Rigged costume candidate; pose and collision acceptance pending",
+  "status": "Pose pilot follows the left arm. Cape and surcoat require broader motion and collision tests.",
+  "fbx_validation": {
+    "armatures": 1,
+    "bones": 341,
+    "weighted_costume_meshes": 10,
+    "triangles": 1783326,
+    "missing_material_faces": 0
+  },
+  "files": {
+    "Rose_Costume_Rig_Candidate.fbx": {
+      "bytes": 119268140,
+      "sha256": "eaf7df7e4ed6a3e2e98034b1028ecc7b202f187187ef97e2413d12b1a2b3e597"
+    },
+    "Rose_Rigged_Review.blend": {
+      "bytes": 124236248,
+      "sha256": "dd867dc0034fbef1d9b83705d8061b3851a9de400f1b48c6abc3fca570fa2fe5"
+    },
+    "Rose_Pose_Review.png": {
+      "bytes": 898295,
+      "sha256": "a8beee01de97c88dc1f0725a16b0acfe11771ee82bb3da9313cb420c848c19d4"
+    },
+    "Rose_BodyMask_Motion_Review.blend": {
+      "bytes": 124243970,
+      "sha256": "27d99adf58e6f8b06bd348cf21c59d6f5be7058f5b561a39da65a8f0eebb7ad2"
+    },
+    "Textures/texture_diffuse_00.png": {
+      "bytes": 5470024,
+      "sha256": "3e9be17bf012da17e44cae26cfd177d9c0c9ea03160f042a305a24e0519395e9"
+    },
+    "Textures/texture_metallic_00.png": {
+      "bytes": 4825195,
+      "sha256": "5c5dd96b5ab335f4429e47b4b3f7faf65dbe11e2ba8d1c7c7bf4f9d4257d3826"
+    },
+    "Textures/texture_roughness_00.png": {
+      "bytes": 4701331,
+      "sha256": "f2d6fa3494062057e0e143a65292c05e8234d3d61e2cc25f9485a0192f599a20"
+    },
+    "Textures/texture_normal_00.png": {
+      "bytes": 2847375,
+      "sha256": "551383e2f4af5ff9fa67d1def0d30be8a4e61d66c5c0917fef80879b122c77b8"
+    }
+  },
+  "source_folder": "Z:\\Rodin_Character_Models\\Rose\\_Costume\\US_armor",
+  "workflow": "FBX contains costume meshes and MetaHuman armature; diagnostic body excluded. Blender scene retains body for fit review. Texture maps are copied separately."
+}
