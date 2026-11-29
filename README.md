@@ -12,6 +12,12 @@ These are the latest dressed builds for Rose, Nyxen and Astaroth. The images are
 | Nyxen | <img src="_HERO_BLUEPRINTS/Nyxen_front.png" height="360"> | <img src="_HERO_BLUEPRINTS/Nyxen_three_quarter.png" height="360"> |
 | Astaroth | <img src="_HERO_BLUEPRINTS/Astaroth_front.png" height="360"> | <img src="_HERO_BLUEPRINTS/Astaroth_three_quarter.png" height="360"> |
 
+## Video
+
+**TSTW battle full v1**, a rough first cut. Click the image to watch it on YouTube: https://youtu.be/wqukeulCxCg
+
+[![TSTW battle full v1](https://img.youtube.com/vi/wqukeulCxCg/maxresdefault.jpg)](https://youtu.be/wqukeulCxCg)
+
 ## Characters
 
 | Character | Folder | Current-gen exports | Costume |
