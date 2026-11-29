@@ -2,6 +2,16 @@
 
 This repo holds 3D character models for a Dungeons & Dragons cast. The models were generated with Rodin from multi-view reference images. Later stages fit them to MetaHuman rigs and build their costumes piece by piece. The repo stores the images and text around that work: reference views, texture sets, review renders, assessment sheets, manifests and scripts. The mesh and scene files themselves stay on the local working copy (see [What is not in the repo](#what-is-not-in-the-repo)).
 
+## Current hero blueprints
+
+These are the latest dressed builds for Rose, Nyxen and Astaroth. The images are in `_HERO_BLUEPRINTS/`.
+
+| Hero | Front | Three-quarter |
+|---|---|---|
+| Rose | <img src="_HERO_BLUEPRINTS/Rose_front.png" height="360"> | <img src="_HERO_BLUEPRINTS/Rose_three_quarter.png" height="360"> |
+| Nyxen | <img src="_HERO_BLUEPRINTS/Nyxen_front.png" height="360"> | <img src="_HERO_BLUEPRINTS/Nyxen_three_quarter.png" height="360"> |
+| Astaroth | <img src="_HERO_BLUEPRINTS/Astaroth_front.png" height="360"> | <img src="_HERO_BLUEPRINTS/Astaroth_three_quarter.png" height="360"> |
+
 ## Characters
 
 | Character | Folder | Current-gen exports | Costume |
@@ -89,6 +99,7 @@ Folder names inside old-gen sets were kept as they were when the work was done, 
 ## Top-level files
 
 - `_OLD_GEN_2026-11-22_to_24_shared_pipeline/`: the PowerShell and Python scripts that produced the old-gen assessment sheets, including `fbx_to_obj.py`, plus the shared run logs and stats summaries.
+- `_HERO_BLUEPRINTS/`: the current hero blueprint renders shown at the top of this README.
 - `need_sort/`: 22 screenshots that could not be matched to a character yet.
 - `cast_faces.jpg`: a face sheet across the cast.
 
