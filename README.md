@@ -6,11 +6,11 @@ This repo holds 3D character models for a Dungeons & Dragons cast. The models we
 
 | Character | Folder | Current-gen exports | Costume |
 |---|---|---|---|
-| Agmundr | `Agmundr/` | 2M, 200K quad (each also has an `_updated` version) | rigged candidate |
+| Agmundr | `Agmundr/` | 2M, 200K quad (each also has an `_updated` version) | rigged candidate, 16-article breakout |
 | Astaroth | `Astaroth/` | 2M, 200K quad, 10K n-gon, BANG 200K quad | rigged candidate |
 | Lilith (adult) | `Lilith/` | 2M, 200K quad, BANG 200K quad | none yet |
 | Lilith (kid) | `lilith-kid/` | none yet | none yet |
-| Nyxen | `Nyxen/` | 2M, 200K quad | rigged candidate, 23 articles |
+| Nyxen | `Nyxen/` | 2M, 200K quad | rigged candidate, 21 articles |
 | Rose | `Rose/` | 2M, 200K quad | rigged candidate, 17 articles |
 | Sylas (adult) | `Sylas/` | 2M, 200K quad | none yet |
 | Sylas (kid) | `Sylas-kid/` | 2M, 200K quad | none yet |
@@ -38,7 +38,7 @@ Every character except Sylas (teen) also has an older generation folder (see bel
 
 **assesments/** holds the sheets used to judge each export. These include export reviews, single-view reviews of the 2M meshes, comparison sheets between passes, ID-prep sheets, MetaHuman fitting screenshots, and for Nyxen a series of DAZ review renders.
 
-Agmundr also has `Metahuman_process/` (screenshots from his MetaHuman conversion) and `Agmundr_Voice_Samples.wav`.
+Agmundr also has `Metahuman_process/` (screenshots from his MetaHuman conversion) and two voice recordings, `Agmundr_Voice_Samples.wav` and `agmundr_lines.wav`.
 
 ## Costumes
 
@@ -53,7 +53,10 @@ Agmundr, Astaroth, Nyxen and Rose each have a costume folder. Every costume is w
 
 A costume folder can hold:
 
-- **Article folders**, one per costume piece, named with the character's code, a number and the piece name (`NY-01_Underlayer_Shirt` to `NY-23_Signet_Ring` for Nyxen, `RO-02_Cream_Underskirt` to `RO-18_Healer_Satchel` for Rose). Each holds reference views of the piece. Rose's articles also have a `2M_OBJ/` export of the piece with its texture set. Nyxen's articles have reference images only so far.
+- **Article folders**, one per costume piece, named with the character's code, a number and the piece name. Each holds reference views of the piece, plus a `2M_OBJ/` export once the piece has been generated (textures in the repo, mesh local).
+  - Rose: `RO-02_Cream_Underskirt` to `RO-18_Healer_Satchel`. All 17 have a `2M_OBJ/` export.
+  - Nyxen: `NY-01_Underlayer_Shirt` to `NY-21_Mask_of_Mask`. 14 of the 21 have a `2M_OBJ/` export.
+  - Agmundr: `Break-Out/AG-01_Torso_Armor` to `Break-Out/AG-16_Bag_of_Holding`. `BREAKOUT_INDEX.md` lists the 16 planned pieces from his final-battle kit sheet, and each piece folder has a `README.md` describing it. 14 folders exist so far (AG-08 Burgundy Sash and AG-10 Trousers do not), and 12 have a `2M_OBJ/` export (all but the two pauldrons). The armor concept images and the Goliath Mountainbreaker character sheet that were in `references/` now sit at the top of `Break-Out/`.
 - **A `<Character>/` package** with the rigged candidate. Its `README.md` lists the contents and `MANIFEST.json` records the status, FBX validation counts and SHA-256 checksums. The repo also has the rebind diagnostics JSON, the motion and pose review renders, the costume-hide mask and the costume textures. The FBX and `.blend` files are local only.
 - **Whole-costume exports:** `OBJ_1M_BANG/` and `OBJ_2M_BANG/` for Agmundr, `2M_OBJ/` for Astaroth, and `US_armor/` for Nyxen and Rose. Textures are in the repo and meshes are local.
 
