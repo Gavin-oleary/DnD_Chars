@@ -1,0 +1,227 @@
+{
+    "pants":  {
+                  "src":  "pants",
+                  "scale":  0.50,
+                  "neck_z_garment":  1.89,
+                  "neck_z_body":  1.02,
+                  "torso_band_body":  [
+                                          0.80,
+                                          0.95
+                                      ],
+                  "margin":  0.004,
+                  "max_gap":  0.012,
+                  "stack_reset":  true,
+                  "push_iters":  5,
+                  "trim_below_z":  0.42,
+                  "relax_sigma":  1.2,
+                  "field_spread":  6
+              },
+    "boots":  {
+                  "src":  "boots",
+                  "scale":  0.245,
+                  "scale_z":  0.25,
+                  "neck_z_garment":  0.0,
+                  "neck_z_body":  -0.003,
+                  "ty_fixed":  0.0,
+                  "side_offset":  [
+                                      0.045,
+                                      -0.06
+                                  ],
+                  "margin":  0.006,
+                  "push_iters":  4,
+                  "relax_sigma":  1,
+                  "show_with":  [
+                                    "pants"
+                                ],
+                  "max_gap":  0.012,
+                  "field_spread":  4,
+                  "compress_above_z":  0.18,
+                  "compress_max":  0.01,
+                  "final_strict":  2,
+                  "compress_blur":  25,
+                  "compress_smooth":  5
+              },
+    "shirt":  {
+                  "src":  "shirt",
+                  "scale":  0.42,
+                  "neck_z_garment":  1.77,
+                  "neck_z_body":  1.53,
+                  "torso_band_body":  [
+                                          0.95,
+                                          1.30
+                                      ],
+                  "sleeves":  true,
+                  "armpit_z_garment":  1.10,
+                  "sleeve_end_z_garment":  0.02,
+                  "cuff_len":  0.20,
+                  "cuff_extend":  0.0,
+                  "sleeve_radius":  0.055,
+                  "margin":  0.004,
+                  "inflate_iters":  2,
+                  "push_iters":  4,
+                  "show_with":  [
+                                    "pants",
+                                    "boots"
+                                ]
+              },
+    "vest":  {
+                 "src":  "vest",
+                 "scale":  0.31,
+                 "neck_z_garment":  1.82,
+                 "neck_z_body":  1.53,
+                 "torso_band_body":  [
+                                         1.00,
+                                         1.30
+                                     ],
+                 "margin":  0.006,
+                 "inflate_iters":  2,
+                 "push_iters":  4,
+                 "show_with":  [
+                                   "pants",
+                                   "boots"
+                               ],
+                 "max_gap":  0.012
+             },
+    "coat_solo":  {
+                      "src":  "coat",
+                      "scale":  0.74,
+                      "neck_z_garment":  1.74,
+                      "neck_z_body":  1.53,
+                      "torso_band_body":  [
+                                              0.95,
+                                              1.30
+                                          ],
+                      "sleeves":  true,
+                      "armpit_z_garment":  1.39,
+                      "sleeve_end_z_garment":  0.935,
+                      "cuff_len":  0.22,
+                      "cuff_extend":  0.0,
+                      "sleeve_radius":  0.06,
+                      "margin":  0.012,
+                      "inflate_iters":  2,
+                      "push_iters":  4,
+                      "stack_ignore":  true
+                  },
+    "coat":  {
+                 "src":  "coat",
+                 "scale":  0.74,
+                 "neck_z_garment":  1.74,
+                 "neck_z_body":  1.53,
+                 "torso_band_body":  [
+                                         0.95,
+                                         1.30
+                                     ],
+                 "sleeves":  true,
+                 "armpit_z_garment":  1.39,
+                 "sleeve_end_z_garment":  0.935,
+                 "cuff_len":  0.22,
+                 "cuff_extend":  0.0,
+                 "sleeve_radius":  0.06,
+                 "margin":  0.012,
+                 "inflate_iters":  2,
+                 "push_iters":  4,
+                 "stack_write":  false,
+                 "use_culled":  true,
+                 "show_with":  [
+                                   "pants",
+                                   "boots",
+                                   "vest",
+                                   "belt",
+                                   "book",
+                                   "ascot"
+                               ]
+             },
+    "boots_view":  {
+                       "src":  "boots",
+                       "scale":  0.225,
+                       "scale_z":  0.25,
+                       "neck_z_garment":  0.0,
+                       "neck_z_body":  -0.003,
+                       "ty_fixed":  0.0,
+                       "side_offset":  [
+                                           0.05,
+                                           -0.053
+                                       ],
+                       "margin":  0.006,
+                       "push_iters":  4,
+                       "relax_sigma":  1,
+                       "show_with":  [
+
+                                     ],
+                       "stack_ignore":  true,
+                       "max_gap":  0.012,
+                       "field_spread":  4
+                   },
+    "pants_view":  {
+                       "src":  "pants",
+                       "scale":  0.50,
+                       "neck_z_garment":  1.89,
+                       "neck_z_body":  1.02,
+                       "torso_band_body":  [
+                                               0.80,
+                                               0.95
+                                           ],
+                       "margin":  0.004,
+                       "max_gap":  0.012,
+                       "stack_reset":  true,
+                       "push_iters":  5,
+                       "trim_below_z":  0.42,
+                       "stack_ignore":  true,
+                       "relax_sigma":  1.2,
+                       "field_spread":  6
+                   },
+    "ascot":  {
+                  "src":  "ascot",
+                  "scale":  0.17,
+                  "neck_z_garment":  1.89,
+                  "neck_z_body":  1.64,
+                  "ty_fixed":  0.03,
+                  "margin":  0.004,
+                  "with_neck":  true,
+                  "stack_write":  false,
+                  "push_iters":  4,
+                  "relax_sigma":  1,
+                  "field_spread":  4,
+                  "show_with":  [
+                                    "vest",
+                                    "belt"
+                                ],
+                  "use_culled":  true,
+                  "cam_scale":  0.8,
+                  "cam_z":  1.35,
+                  "trim_boxes":  [
+                                     [
+                                         [
+                                             "z",
+                                             "\u003c",
+                                             1.56
+                                         ],
+                                         [
+                                             "y",
+                                             "\u003e",
+                                             0.03
+                                         ]
+                                     ]
+                                 ]
+              },
+    "belt":  {
+                 "src":  "belt",
+                 "z_body":  1.04
+             },
+    "book":  {
+                 "src":  "spell_book",
+                 "scale":  0.115,
+                 "angle_deg":  -75,
+                 "z_center":  0.88,
+                 "gap":  0.006,
+                 "tilt_deg":  0
+             },
+    "staff":  {
+                  "src":  "staff",
+                  "scale":  0.92,
+                  "grip_frac":  0.58,
+                  "side":  "r",
+                  "grip_back":  0.025,
+                  "grip_in":  0.03
+              }
+}

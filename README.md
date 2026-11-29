@@ -1,21 +1,21 @@
 # DnD_Chars
 
-This repo holds 3D character models for a Dungeons & Dragons cast. The models were generated with Rodin from multi-view reference images. The repo stores the images and text around them: reference views, texture sets, review renders and assessment sheets. The mesh files themselves stay on the local working copy (see [What is not in the repo](#what-is-not-in-the-repo)).
+This repo holds 3D character models for a Dungeons & Dragons cast. The models were generated with Rodin from multi-view reference images. Later stages fit them to MetaHuman rigs and build their costumes piece by piece. The repo stores the images and text around that work: reference views, texture sets, review renders, assessment sheets, manifests and scripts. The mesh and scene files themselves stay on the local working copy (see [What is not in the repo](#what-is-not-in-the-repo)).
 
 ## Characters
 
-| Character | Folder | Current-gen exports |
-|---|---|---|
-| Agmundr | `Agmundr/` | 2M, 200K quad |
-| Astaroth | `Astaroth/` | 2M, 200K quad, 10K n-gon, BANG 200K quad |
-| Lilith (adult) | `Lilith/` | 2M, 200K quad, BANG 200K quad |
-| Lilith (kid) | `lilith-kid/` | none yet |
-| Nyxen | `Nyxen/` | 2M, 200K quad |
-| Rose | `Rose/` | 2M, 200K quad |
-| Sylas (adult) | `Sylas/` | 2M, 200K quad |
-| Sylas (kid) | `Sylas-kid/` | 2M, 200K quad |
-| Sylas (teen) | `Sylas-teen/` | 2M, 200K quad |
-| Umbral serpent | `Umbral_serpent/` | 2M, 200K quad |
+| Character | Folder | Current-gen exports | Costume |
+|---|---|---|---|
+| Agmundr | `Agmundr/` | 2M, 200K quad (each also has an `_updated` version) | rigged candidate |
+| Astaroth | `Astaroth/` | 2M, 200K quad, 10K n-gon, BANG 200K quad | rigged candidate |
+| Lilith (adult) | `Lilith/` | 2M, 200K quad, BANG 200K quad | none yet |
+| Lilith (kid) | `lilith-kid/` | none yet | none yet |
+| Nyxen | `Nyxen/` | 2M, 200K quad | rigged candidate, 23 articles |
+| Rose | `Rose/` | 2M, 200K quad | rigged candidate, 17 articles |
+| Sylas (adult) | `Sylas/` | 2M, 200K quad | none yet |
+| Sylas (kid) | `Sylas-kid/` | 2M, 200K quad | none yet |
+| Sylas (teen) | `Sylas-teen/` | 2M, 200K quad | none yet |
+| Umbral serpent | `Umbral_serpent/` | 2M, 200K quad | none yet |
 
 The number in an export name is its polygon budget. "Quad" and "n-gon" give the face type of the remeshed version. A BANG export is a parts breakdown of the model.
 
@@ -25,17 +25,51 @@ Every character except Sylas (teen) also has an older generation folder (see bel
 
 ```
 <Character>/
-  references/                 turnaround views: front, front three-quarter, back, left and right profile
+  references/                 turnaround views and other reference images
   <Character>_OBJ_<budget>/   one folder per current-gen export
   assesments/                 review and comparison sheets for the current-gen exports
+  _Costume/                   costume articles and the rigged costume candidate (Agmundr: _costume/)
   _OLD_GEN_2026-11-22_to_24/  earlier generations, kept for comparison
 ```
 
-**references/** holds the reference images for the character. Sylas also has a full turnaround sheet here.
+**references/** holds the reference images for the character, including the turnaround screenshots sorted out of `need_sort`. Sylas has a full turnaround sheet here, and Astaroth has `Astaroth_Character_Dossier.md`, his character write-up.
 
 **\<Character\>_OBJ_\<budget\>/** holds the texture set for one export: `texture_diffuse`, `texture_metallic`, `texture_normal`, `texture_roughness` and `texture_pbr`, plus a `shaded.png` preview. The matching `base.obj` is local only.
 
-**assesments/** holds the sheets used to judge each export. These include export reviews, single-view reviews of the 2M meshes, comparison sheets between passes, ID-prep sheets, and for Nyxen a series of DAZ review renders.
+**assesments/** holds the sheets used to judge each export. These include export reviews, single-view reviews of the 2M meshes, comparison sheets between passes, ID-prep sheets, MetaHuman fitting screenshots, and for Nyxen a series of DAZ review renders.
+
+Agmundr also has `Metahuman_process/` (screenshots from his MetaHuman conversion) and `Agmundr_Voice_Samples.wav`.
+
+## Costumes
+
+Agmundr, Astaroth, Nyxen and Rose each have a costume folder. Every costume is weighted to a 341-bone MetaHuman armature and is at the same stage: a rigged candidate with pose and collision acceptance still pending. The open issues recorded in each `MANIFEST.json` are:
+
+| Character | Weighted meshes | Open issue |
+|---|---|---|
+| Agmundr | 11 | Gap between forearm and upper arm. The fur mantle and axe are fused. |
+| Astaroth | 1 | Sleeves hang down and do not track the A-pose arms. All outfit parts are fused, and the staff is missing. |
+| Nyxen | 13 | Shoulder and arm break through the fused cuirass, sleeve and cloak. |
+| Rose | 10 | The pose pilot follows the left arm. Cape and surcoat need broader motion and collision tests. |
+
+A costume folder can hold:
+
+- **Article folders**, one per costume piece, named with the character's code, a number and the piece name (`NY-01_Underlayer_Shirt` to `NY-23_Signet_Ring` for Nyxen, `RO-02_Cream_Underskirt` to `RO-18_Healer_Satchel` for Rose). Each holds reference views of the piece. Rose's articles also have a `2M_OBJ/` export of the piece with its texture set. Nyxen's articles have reference images only so far.
+- **A `<Character>/` package** with the rigged candidate. Its `README.md` lists the contents and `MANIFEST.json` records the status, FBX validation counts and SHA-256 checksums. The repo also has the rebind diagnostics JSON, the motion and pose review renders, the costume-hide mask and the costume textures. The FBX and `.blend` files are local only.
+- **Whole-costume exports:** `OBJ_1M_BANG/` and `OBJ_2M_BANG/` for Agmundr, `2M_OBJ/` for Astaroth, and `US_armor/` for Nyxen and Rose. Textures are in the repo and meshes are local.
+
+Rose's costume folder also has `context_full_costume_front.png` and `context_full_costume_back.png`.
+
+## Final candidates
+
+`_FINAL_CANDIDATES/` holds the current candidate for every character except Lilith (kid). Each has a preview image in the repo. All except Umbral serpent also have an ID-prep FBX that is local only (for example `AS_idprep_v004.fbx`). Some candidates carry more:
+
+- **Agmundr:** his MetaHuman files (`MH_AG_01.dna`, `MH_AG_01.json`, `MH_AG_AS_01.mhpkg`), the `AG_idprep_v002` textures, and a `_superseded/` folder with the previous preview.
+- **Agmundr, Astaroth, Nyxen and Rose:** a `Costume/` folder with the rebind v001 diagnostics, motion review and costume-hide mask.
+- **Astaroth:** `accessories/` (horns and tail; textures in the repo, FBX local) and `costume_articles_v1/`. That folder holds the per-article textures (ascot, belt, book, boots, coat, pants, staff and vest), `fit_params.json`, an article sheet, the costume-hide and face-costume-hide masks, and the Python and PowerShell scripts that run the article fitting chain (`article_*.py`, `full_chain.ps1` and related).
+- **Lilith:** `accessories/` with left and right wing FBX files, local only.
+- **Umbral serpent:** rig versions v001 to v003 and a creature FBX (all local), with a review sheet per rig version and a jaw-open render.
+
+## Old generation folders
 
 **_OLD_GEN_2026-11-22_to_24/** holds the work from November 22 to 24, 2026. The pipeline has changed since then, so these sets are older and are kept for comparison only. A typical old-gen folder has:
 
@@ -52,10 +86,11 @@ Folder names inside old-gen sets were kept as they were when the work was done, 
 ## Top-level files
 
 - `_OLD_GEN_2026-11-22_to_24_shared_pipeline/`: the PowerShell and Python scripts that produced the old-gen assessment sheets, including `fbx_to_obj.py`, plus the shared run logs and stats summaries.
+- `need_sort/`: 22 screenshots that could not be matched to a character yet.
 - `cast_faces.jpg`: a face sheet across the cast.
 
 ## What is not in the repo
 
-`.gitignore` excludes the model binaries: `.obj`, `.fbx`, `.glb`, `.usdz`, `.blend`, `.blend1` and `.iAvatar`. Together they come to about 7.5 GB, and 26 of them are over GitHub's 100 MB file limit. They remain in the local working copy next to their textures.
+`.gitignore` excludes the model and scene files: `.obj`, `.fbx`, `.glb`, `.usdz`, `.blend`, `.blend1` and `.iAvatar`. Together they come to about 18 GB, and 86 of them are over GitHub's 100 MB file limit. They remain in the local working copy next to their textures.
 
-`_FINAL_CANDIDATES/` holds the current candidate for Agmundr, Astaroth, Lilith, Nyxen, Rose, Sylas, Sylas (kid) and Sylas (teen). The repo has a preview image for each one, and the candidate FBX files are local only.
+`.gitignore` also excludes `_BLENDER_SIDE_PROJECT/`, a local-only folder that is never committed, and Windows `desktop.ini` files.
