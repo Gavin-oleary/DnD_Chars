@@ -16,11 +16,11 @@ These are the latest dressed builds for Rose, Nyxen and Astaroth. The images are
 
 | Character | Folder | Current-gen exports | Costume |
 |---|---|---|---|
-| Agmundr | `Agmundr/` | 2M, 200K quad (each also has an `_updated` version) | rigged candidate, 16-article breakout |
+| Agmundr | `Agmundr/` | 2M, 200K quad (each also has an `_updated` version) | fit approved (art1), 16-article breakout |
 | Astaroth | `Astaroth/` | 2M, 200K quad, 10K n-gon, BANG 200K quad | rigged candidate |
 | Lilith (adult) | `Lilith/` | 2M, 200K quad, BANG 200K quad | none yet |
 | Lilith (kid) | `lilith-kid/` | none yet | none yet |
-| Nyxen | `Nyxen/` | 2M, 200K quad | rigged candidate, 21 articles |
+| Nyxen | `Nyxen/` | 2M, 200K quad | fit approved (art3), 21 articles |
 | Rose | `Rose/` | 2M, 200K quad | rigged candidate, 17 articles |
 | Sylas (adult) | `Sylas/` | 2M, 200K quad | none yet |
 | Sylas (kid) | `Sylas-kid/` | 2M, 200K quad | none yet |
@@ -61,6 +61,8 @@ Agmundr, Astaroth, Nyxen and Rose each have a costume folder. Every costume is w
 | Nyxen | 13 | Shoulder and arm break through the fused cuirass, sleeve and cloak. |
 | Rose | 10 | The pose pilot follows the left arm. Cape and surcoat need broader motion and collision tests. |
 
+The table reflects the manifests as written. Since then, the Agmundr fit tagged art1 and the Nyxen fit tagged art3 were approved on 2026-11-29 (see [Final candidates](#final-candidates)).
+
 A costume folder can hold:
 
 - **Article folders**, one per costume piece, named with the character's code, a number and the piece name. Each holds reference views of the piece, plus a `2M_OBJ/` export once the piece has been generated (textures in the repo, mesh local).
@@ -77,10 +79,21 @@ Rose's costume folder also has `context_full_costume_front.png` and `context_ful
 `_FINAL_CANDIDATES/` holds the current candidate for every character except Lilith (kid). Each has a preview image in the repo. All except Umbral serpent also have an ID-prep FBX that is local only (for example `AS_idprep_v004.fbx`). Some candidates carry more:
 
 - **Agmundr:** his MetaHuman files (`MH_AG_01.dna`, `MH_AG_01.json`, `MH_AG_AS_01.mhpkg`), the `AG_idprep_v002` textures, and a `_superseded/` folder with the previous preview.
+- **Agmundr and Nyxen:** an approved costume fit, `costume_art1/` for Agmundr and `costume_art3/` for Nyxen. Each `APPROVAL.txt` records the approval by Gavin on 2026-11-29. The repo has five turnaround renders (front, front three-quarter, side, back three-quarter and back), `fit_params.json` and the costume-hide and face-costume-hide masks. The rebind FBX and `.blend` are local only.
 - **Agmundr, Astaroth, Nyxen and Rose:** a `Costume/` folder with the rebind v001 diagnostics, motion review and costume-hide mask.
 - **Astaroth:** `accessories/` (horns and tail; textures in the repo, FBX local) and `costume_articles_v1/`. That folder holds the per-article textures (ascot, belt, book, boots, coat, pants, staff and vest), `fit_params.json`, an article sheet, the costume-hide and face-costume-hide masks, and the Python and PowerShell scripts that run the article fitting chain (`article_*.py`, `full_chain.ps1` and related).
 - **Lilith:** `accessories/` with left and right wing FBX files, local only.
-- **Umbral serpent:** rig versions v001 to v003 and a creature FBX (all local), with a review sheet per rig version and a jaw-open render.
+- **Umbral serpent:** rig versions v001 to v004 and a creature FBX (all local), with a review sheet per rig version, a jaw-open render for v003, and mouth-front and mouth-open renders for v004.
+
+## Final MetaHumans
+
+`_FINAL_METAHUMANS/` holds the Unreal content for Agmundr, Astaroth, Nyxen and Rose, saved on 2026-11-29 from `X:\UE_Projects\ASOT_YP_Rebuild\Content`. Each character has the same layout:
+
+- `Content/MetaHumans/<name>/`: the character's MetaHuman, including the face mesh, with the shared `MetaHumans/Common/` assets
+- `Content/_1A1_/<name>/`: the costume (with its articles) and materials, plus accessories and weapons for Astaroth
+- `Content/_1A1_/Anim/`: the character's animations and the retarget assets
+
+All 1,843 files are `.uasset` files, about 5.1 GB in total, and 11 are over GitHub's 100 MB limit, so they are local only. The repo has `save_log.txt`, which lists the file count and size saved for each character.
 
 ## Old generation folders
 
@@ -100,11 +113,12 @@ Folder names inside old-gen sets were kept as they were when the work was done, 
 
 - `_OLD_GEN_2026-11-22_to_24_shared_pipeline/`: the PowerShell and Python scripts that produced the old-gen assessment sheets, including `fbx_to_obj.py`, plus the shared run logs and stats summaries.
 - `_HERO_BLUEPRINTS/`: the current hero blueprint renders shown at the top of this README.
+- `_FINAL_METAHUMANS/`: the saved Unreal MetaHuman content (see [Final MetaHumans](#final-metahumans)).
 - `need_sort/`: 22 screenshots that could not be matched to a character yet.
 - `cast_faces.jpg`: a face sheet across the cast.
 
 ## What is not in the repo
 
-`.gitignore` excludes the model and scene files: `.obj`, `.fbx`, `.glb`, `.usdz`, `.blend`, `.blend1` and `.iAvatar`. Together they come to about 18 GB, and 86 of them are over GitHub's 100 MB file limit. They remain in the local working copy next to their textures.
+`.gitignore` excludes the model, scene and Unreal asset files: `.obj`, `.fbx`, `.glb`, `.usdz`, `.blend`, `.blend1`, `.iAvatar`, `.uasset` and `.umap`. Together they come to about 28 GB, and 122 of them are over GitHub's 100 MB file limit. They remain in the local working copy next to their textures.
 
 `.gitignore` also excludes `_BLENDER_SIDE_PROJECT/`, a local-only folder that is never committed, and Windows `desktop.ini` files.

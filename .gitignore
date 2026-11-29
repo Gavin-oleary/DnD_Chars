@@ -17,3 +17,7 @@
 
 # Windows folder metadata
 desktop.ini
+
+# Unreal Engine binary assets (local only)
+*.uasset
+*.umap

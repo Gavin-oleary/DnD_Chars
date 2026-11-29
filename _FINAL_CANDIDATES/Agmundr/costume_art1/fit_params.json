@@ -1,0 +1,275 @@
+{
+ "left_boot": {
+  "src": "left_boot",
+  "limb": {
+   "seg": [
+    "calf",
+    "foot:floor"
+   ],
+   "cover": [
+    0.6,
+    1.0
+   ],
+   "side": "l",
+   "yaw_deg": 9.0,
+   "width_mul": 1.08,
+   "offset": [
+    0.04,
+    -0.125,
+    0.0
+   ]
+  },
+  "margin": 0.004,
+  "push_iters": 3,
+  "field_spread": 4,
+  "relax_sigma": 1.5,
+  "final_strict": 2,
+  "cam_scale": 1.0,
+  "cam_z": 0.35,
+  "stack_reset": true
+ },
+ "right_boot": {
+  "src": "right_boot",
+  "limb": {
+   "seg": [
+    "calf",
+    "foot:floor"
+   ],
+   "cover": [
+    0.6,
+    1.0
+   ],
+   "side": "r",
+   "yaw_deg": 9.0,
+   "width_mul": 1.08,
+   "offset": [
+    0.04,
+    -0.125,
+    0.0
+   ]
+  },
+  "margin": 0.004,
+  "push_iters": 3,
+  "field_spread": 4,
+  "relax_sigma": 1.5,
+  "final_strict": 2,
+  "cam_scale": 1.0,
+  "cam_z": 0.35
+ },
+ "left_greave": {
+  "src": "left_greave",
+  "limb": {
+   "seg": [
+    "calf",
+    "foot"
+   ],
+   "cover": [
+    0.02,
+    0.8
+   ],
+   "side": "l",
+   "width_mul": 1.2,
+   "offset": [
+    0.015,
+    0.05,
+    0.0
+   ]
+  },
+  "margin": 0.004,
+  "push_iters": 3,
+  "field_spread": 4,
+  "relax_sigma": 1.5,
+  "cam_scale": 1.2,
+  "cam_z": 0.5,
+  "final_strict": 1
+ },
+ "right_greave": {
+  "src": "right_greave",
+  "limb": {
+   "seg": [
+    "calf",
+    "foot"
+   ],
+   "cover": [
+    0.02,
+    0.8
+   ],
+   "side": "r",
+   "width_mul": 1.2,
+   "offset": [
+    0.015,
+    0.05,
+    0.0
+   ]
+  },
+  "margin": 0.004,
+  "push_iters": 3,
+  "field_spread": 4,
+  "relax_sigma": 1.5,
+  "cam_scale": 1.2,
+  "cam_z": 0.5,
+  "final_strict": 1
+ },
+ "war_kilt": {
+  "src": "war_kilt",
+  "scale": 0.36,
+  "neck_z_garment": 1.433,
+  "neck_z_body": 1.33,
+  "torso_band_body": [
+   1.05,
+   1.25
+  ],
+  "margin": 0.006,
+  "push_iters": 4,
+  "field_spread": 8,
+  "relax_sigma": 2.0,
+  "max_gap": 0.012,
+  "max_gap_above_z": 1.05,
+  "cam_scale": 1.4,
+  "cam_z": 1.0,
+  "drape": {
+   "z_waist": 1.12,
+   "gap": 0.012,
+   "flare": 0.03,
+   "use_stack": false,
+   "props": [],
+   "blend": 0.08,
+   "relief_max": 0.03,
+   "r_max": 0.45,
+   "push_only": true
+  }
+ },
+ "torso_armor": {
+  "src": "torso_armor",
+  "scale": 0.42,
+  "neck_z_garment": 1.902,
+  "neck_z_body": 2.1,
+  "torso_band_body": [
+   1.5,
+   1.8
+  ],
+  "with_neck": true,
+  "margin": 0.006,
+  "push_iters": 4,
+  "field_spread": 6,
+  "relax_sigma": 1.2,
+  "max_gap": 0.012,
+  "show_with": [
+   "war_kilt"
+  ],
+  "cam_scale": 1.6,
+  "cam_z": 1.7
+ },
+ "utility_belt": {
+  "src": "utility_belt",
+  "mode": "belt",
+  "z_body": 1.3,
+  "xmax": 0.4,
+  "gap": 0.006
+ },
+ "fur_mantle": {
+  "src": "fur_mantle",
+  "scale": 0.58,
+  "neck_z_garment": 1.565,
+  "neck_z_body": 2.14,
+  "torso_band_body": [
+   1.7,
+   1.95
+  ],
+  "with_neck": true,
+  "margin": 0.01,
+  "push_iters": 4,
+  "field_spread": 8,
+  "relax_sigma": 2.0,
+  "stack_write": false,
+  "show_with": [
+   "torso_armor",
+   "war_kilt",
+   "utility_belt"
+  ],
+  "cam_scale": 1.6,
+  "cam_z": 1.7
+ },
+ "left_bracer": {
+  "src": "left_bracer",
+  "limb": {
+   "seg": [
+    "lowerarm",
+    "hand"
+   ],
+   "cover": [
+    0.08,
+    1.0
+   ],
+   "side": "l"
+  },
+  "margin": 0.004,
+  "push_iters": 3,
+  "field_spread": 4,
+  "relax_sigma": 1.5,
+  "final_strict": 1,
+  "cam_scale": 1.6,
+  "cam_z": 1.5
+ },
+ "right_bracer": {
+  "src": "right_bracer",
+  "limb": {
+   "seg": [
+    "lowerarm",
+    "hand"
+   ],
+   "cover": [
+    0.08,
+    1.0
+   ],
+   "side": "r"
+  },
+  "margin": 0.004,
+  "push_iters": 3,
+  "field_spread": 4,
+  "relax_sigma": 1.5,
+  "final_strict": 1,
+  "cam_scale": 1.6,
+  "cam_z": 1.5
+ },
+ "bag_of_holding": {
+  "src": "bag_of_holding",
+  "scale": 0.11,
+  "angle_deg": -60,
+  "z_center": 1.16,
+  "gap": 0.004,
+  "tilt_deg": 0,
+  "xmax": 0.4,
+  "hang": true,
+  "max_tilt": 24,
+  "spread_deg": 10,
+  "clear_of": [
+   "war_kilt",
+   "utility_belt"
+  ]
+ },
+ "collectors_axe": {
+  "src": "collectors_axe",
+  "scale": 0.94,
+  "angle_deg": 180,
+  "z_center": 1.58,
+  "gap": -0.055,
+  "tilt_deg": -3,
+  "roll_deg": 48,
+  "xmax": 0.6,
+  "spread_deg": 25,
+  "clear_of": [
+   "fur_mantle",
+   "torso_armor",
+   "utility_belt"
+  ]
+ },
+ "_rigid": {
+  "bag_of_holding": "pelvis",
+  "collectors_axe": "spine_05"
+ },
+ "_skirt_blur": [
+  "war_kilt",
+  "fur_mantle"
+ ]
+}

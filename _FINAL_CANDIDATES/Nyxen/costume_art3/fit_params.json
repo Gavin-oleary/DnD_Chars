@@ -1,0 +1,420 @@
+{
+ "leather_trousers": {
+  "src": "leather_trousers",
+  "scale": 0.53,
+  "neck_z_garment": 1.889,
+  "neck_z_body": 1.11,
+  "torso_band_body": [
+   0.85,
+   1.05
+  ],
+  "margin": 0.004,
+  "max_gap": 0.01,
+  "stack_reset": true,
+  "push_iters": 5,
+  "trim_below_z": 0.42,
+  "relax_sigma": 1.2,
+  "field_spread": 6,
+  "cam_scale": 1.2,
+  "cam_z": 0.6
+ },
+ "tall_boots_lr": {
+  "src": "tall_boots_lr",
+  "limb": {
+   "seg": [
+    "calf",
+    "foot:floor"
+   ],
+   "cover": [
+    0.1,
+    1.0
+   ],
+   "offset": [
+    0.0,
+    -0.085,
+    0.0
+   ],
+   "yaw_deg": 9.0
+  },
+  "margin": 0.004,
+  "push_iters": 4,
+  "field_spread": 4,
+  "relax_sigma": 1.0,
+  "max_gap": 0.008,
+  "conform_t": 0.012,
+  "conform_reach": 0.06,
+  "final_strict": 2,
+  "cam_scale": 1.0,
+  "cam_z": 0.35,
+  "show_with": [
+   "leather_trousers"
+  ]
+ },
+ "underlayer_shirt": {
+  "src": "underlayer_shirt",
+  "scale": 0.45,
+  "neck_z_garment": 1.678,
+  "neck_z_body": 1.715,
+  "torso_band_body": [
+   1.2,
+   1.5
+  ],
+  "sleeves": true,
+  "armpit_z_garment": 0.97,
+  "sleeve_end_z_garment": -0.01,
+  "cuff_len": 0.1,
+  "cuff_extend": 0.0,
+  "sleeve_radius": 0.045,
+  "margin": 0.004,
+  "max_gap": 0.005,
+  "push_iters": 4,
+  "show_with": [
+   "leather_trousers"
+  ],
+  "cam_scale": 1.6,
+  "cam_z": 1.3,
+  "trim_boxes": [
+   [
+    [
+     "z",
+     "<",
+     1.1
+    ]
+   ],
+   [
+    [
+     "x",
+     ">",
+     0.33
+    ],
+    [
+     "z",
+     "<",
+     1.37
+    ]
+   ],
+   [
+    [
+     "x",
+     "<",
+     -0.33
+    ],
+    [
+     "z",
+     "<",
+     1.37
+    ]
+   ]
+  ],
+  "compress_above_z": 1.1,
+  "compress_max": 0.006,
+  "compress_reach": 0.15,
+  "compress_blur": 6,
+  "compress_smooth": 3,
+  "compress_skip": [
+   [
+    [
+     "x",
+     ">",
+     -0.21
+    ],
+    [
+     "x",
+     "<",
+     0.21
+    ]
+   ]
+  ]
+ },
+ "strapped_leather_jerkin": {
+  "src": "strapped_leather_jerkin",
+  "scale": 0.34,
+  "neck_z_garment": 1.893,
+  "neck_z_body": 1.72,
+  "torso_band_body": [
+   1.2,
+   1.5
+  ],
+  "margin": 0.006,
+  "max_gap": 0.01,
+  "push_iters": 4,
+  "field_spread": 6,
+  "relax_sigma": 1.2,
+  "show_with": [
+   "underlayer_shirt",
+   "leather_trousers"
+  ],
+  "cam_scale": 1.6,
+  "cam_z": 1.3
+ },
+ "chest_harness": {
+  "src": "chest_harness",
+  "scale": 0.33,
+  "neck_z_garment": 1.897,
+  "neck_z_body": 1.72,
+  "torso_band_body": [
+   1.2,
+   1.5
+  ],
+  "margin": 0.004,
+  "max_gap": 0.006,
+  "push_iters": 4,
+  "field_spread": 6,
+  "relax_sigma": 1.2,
+  "show_with": [
+   "strapped_leather_jerkin",
+   "underlayer_shirt",
+   "leather_trousers"
+  ],
+  "cam_scale": 1.6,
+  "cam_z": 1.3,
+  "trim_boxes": [
+   [
+    [
+     "x",
+     ">",
+     0.19
+    ],
+    [
+     "z",
+     "<",
+     1.47
+    ]
+   ],
+   [
+    [
+     "x",
+     "<",
+     -0.19
+    ],
+    [
+     "z",
+     "<",
+     1.47
+    ]
+   ]
+  ]
+ },
+ "vambraces_lr": {
+  "src": "vambraces_lr",
+  "limb": {
+   "seg": [
+    "lowerarm",
+    "hand"
+   ],
+   "cover": [
+    -0.06,
+    1.0
+   ]
+  },
+  "margin": 0.004,
+  "push_iters": 4,
+  "field_spread": 4,
+  "relax_sigma": 1.0,
+  "max_gap": 0.006,
+  "conform_t": 0.008,
+  "conform_reach": 0.06,
+  "final_strict": 1,
+  "show_with": [
+   "underlayer_shirt"
+  ],
+  "cam_scale": 1.6,
+  "cam_z": 1.2
+ },
+ "scale_hip_fauld_lr": {
+  "src": "scale_hip_fauld_lr",
+  "z_top": 1.12,
+  "open_deg": 50,
+  "height_mul": 1.3,
+  "gap": 0.006,
+  "props": [
+   "leather_trousers"
+  ],
+  "xmax": 0.3
+ },
+ "mask_of_mask": {
+  "src": "mask_of_mask",
+  "scale": 0.1,
+  "angle_deg": 62,
+  "z_center": 0.99,
+  "gap": 0.004,
+  "tilt_deg": 0,
+  "xmax": 0.3,
+  "hang": true,
+  "max_tilt": 20,
+  "spread_deg": 12,
+  "clear_of": [
+   "scale_hip_fauld_lr",
+   "leather_trousers",
+   "strapped_leather_jerkin",
+   "violet_front_tabard"
+  ]
+ },
+ "sword_scabbard_mount": {
+  "src": "sword_scabbard_mount",
+  "scale": 0.446,
+  "angle_deg": 100,
+  "z_center": 0.69,
+  "gap": 0.006,
+  "tilt_deg": 0,
+  "roll_deg": -20,
+  "xmax": 0.3,
+  "spread_deg": 12,
+  "clear_of": [
+   "scale_hip_fauld_lr",
+   "leather_trousers",
+   "tall_boots_lr"
+  ]
+ },
+ "blade_of_broken_mirrors": {
+  "src": "blade_of_broken_mirrors",
+  "sheath": "sword_scabbard_mount",
+  "scale": 0.5,
+  "guard_gap": 0.004
+ },
+ "dagger_sheath": {
+  "src": "dagger_sheath",
+  "scale": 0.168,
+  "angle_deg": -100,
+  "z_center": 0.95,
+  "gap": 0.004,
+  "tilt_deg": 0,
+  "roll_deg": -15,
+  "xmax": 0.3,
+  "spread_deg": 12,
+  "clear_of": [
+   "scale_hip_fauld_lr",
+   "leather_trousers"
+  ]
+ },
+ "parrying_dagger": {
+  "src": "parrying_dagger",
+  "sheath": "dagger_sheath",
+  "scale": 0.21,
+  "guard_gap": 0.004
+ },
+ "_rigid": {
+  "mask_of_mask": "pelvis",
+  "sword_scabbard_mount": "pelvis",
+  "blade_of_broken_mirrors": "pelvis",
+  "dagger_sheath": "pelvis",
+  "parrying_dagger": "pelvis"
+ },
+ "_skirt_blur": [
+  "scale_hip_fauld_lr",
+  "violet_front_tabard",
+  "violet_cloak"
+ ],
+ "violet_front_tabard": {
+  "src": "violet_front_tabard",
+  "z_top": 1.13,
+  "arc_deg": 90,
+  "height_mul": 1.0,
+  "gap": 0.006,
+  "props": [
+   "leather_trousers",
+   "scale_hip_fauld_lr",
+   "tall_boots_lr"
+  ],
+  "xmax": 0.3
+ },
+ "violet_cloak": {
+  "src": "violet_cloak",
+  "scale": 0.75,
+  "neck_z_garment": 1.926,
+  "neck_z_body": 1.82,
+  "torso_band_body": [
+   1.3,
+   1.6
+  ],
+  "with_neck": true,
+  "margin": 0.008,
+  "push_iters": 4,
+  "field_spread": 8,
+  "relax_sigma": 2.0,
+  "max_gap": 0.015,
+  "max_gap_above_z": 1.35,
+  "skin_skip": [
+   [
+    [
+     "x",
+     ">",
+     0.24
+    ],
+    [
+     "z",
+     "<",
+     1.5
+    ]
+   ],
+   [
+    [
+     "x",
+     "<",
+     -0.24
+    ],
+    [
+     "z",
+     "<",
+     1.5
+    ]
+   ]
+  ],
+  "behind_gap": 0.02,
+  "stack_write": false,
+  "cam_scale": 2.2,
+  "cam_z": 1.0,
+  "show_with": [
+   "leather_trousers",
+   "tall_boots_lr",
+   "underlayer_shirt",
+   "strapped_leather_jerkin",
+   "chest_harness",
+   "vambraces_lr",
+   "scale_hip_fauld_lr",
+   "violet_front_tabard"
+  ],
+  "trim_boxes": [
+   [
+    [
+     "y",
+     "<",
+     -0.02
+    ],
+    [
+     "x",
+     ">",
+     -0.26
+    ],
+    [
+     "x",
+     "<",
+     0.26
+    ],
+    [
+     "z",
+     "<",
+     1.6
+    ]
+   ]
+  ],
+  "drape": {
+   "z_waist": 1.45,
+   "gap": 0.012,
+   "flare": 0.03,
+   "use_stack": false,
+   "props": [
+    "leather_trousers",
+    "scale_hip_fauld_lr",
+    "tall_boots_lr",
+    "strapped_leather_jerkin",
+    "chest_harness"
+   ],
+   "blend": 0.15,
+   "relief_max": 0.08,
+   "r_max": 0.34,
+   "push_only": true,
+   "back_only": true
+  }
+ }
+}
